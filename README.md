@@ -4,6 +4,16 @@ Scheduled Task Monitor — Check scheduled reports against receipts and business
 
 [中文使用指南](packages/harness/README.zh.md) · [English guide](packages/harness/README.md) · [Zhiyuan Vision tools](https://www.zhiyuanv.com/software.html?lang=en)
 
+## Try it in DeepSeek Harness
+
+Check the CSV, time zone, working days and date column against the receipt. Use the write digest to link the file to the run.
+
+[See the walkthrough](https://www.zhiyuanv.com/en/deepseek-harness-runwatch-plugin.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=runwatch)
+
+用工作区里的 CSV 和对应回执复查。核对时区、工作日和日期列，再检查写入摘要能否把文件关联到本次任务。
+
+[操作教程](https://www.zhiyuanv.com/deepseek-harness-runwatch-plugin.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=runwatch)
+
 ## Install
 
 ```bash
