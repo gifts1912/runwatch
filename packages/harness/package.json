@@ -1,8 +1,8 @@
 {
   "name": "dsh-runwatch",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Scheduled Task Monitor — Check scheduled reports against receipts and business dates. Separate delivery, execution, model and file evidence. Local processing on your computer.",
-  "homepage": "https://github.com/gifts1912/runwatch",
+  "homepage": "https://zhiyuanv.com/runwatch.html",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/gifts1912/runwatch.git",

@@ -1,0 +1,42 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "runwatch",
+  "displayName": "Scheduled Task Monitor · RunWatch",
+  "version": "0.1.1",
+  "description": "Scheduled Task Monitor — Check scheduled reports against receipts and business dates. Separate delivery, execution, model and file evidence. Local processing on your computer.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Use RunWatch in the current workspace",
+    "Run RunWatch on this project and open the interactive view"
+  ],
+  "author": {
+    "name": "Yunfan"
+  },
+  "homepage": "https://zhiyuanv.com/runwatch.html",
+  "license": "UNLICENSED",
+  "keywords": [
+    "runwatch",
+    "定时任务巡检",
+    "任务巡检",
+    "scheduled task monitor",
+    "schedule",
+    "cron",
+    "monitor",
+    "report",
+    "automation",
+    "calendar",
+    "workflow",
+    "audit",
+    "timezone",
+    "alert",
+    "deepseek-harness",
+    "dsh-plugin",
+    "mcp-server",
+    "mcp",
+    "local-first",
+    "typescript",
+    "codex",
+    "claude-code",
+    "cursor"
+  ]
+}

@@ -28231,7 +28231,7 @@ import { join as join5 } from "node:path";
 // package.json
 var package_default = {
   name: "runwatch",
-  version: "0.1.0",
+  version: "0.1.1",
   private: true,
   type: "module",
   description: "\u5B9A\u65F6\u4EFB\u52A1\u5DE1\u68C0\uFF1A\u6838\u5BF9\u8BA1\u5212\u56DE\u6267\u548C\u62A5\u8868\u4E1A\u52A1\u65E5\uFF0C\u533A\u5206\u6295\u9012\u3001\u6267\u884C\u3001\u6A21\u578B\u548C\u6587\u4EF6\u8BC1\u636E\u3002\u79BB\u7EBF\u6838\u5BF9\uFF0C\u4E0D\u81EA\u52A8\u91CD\u8DD1\uFF0C\u672C\u673A\u5904\u7406\u3002",

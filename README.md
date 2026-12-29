@@ -6,23 +6,29 @@ Scheduled Task Monitor — Check scheduled reports against receipts and business
 
 ## Install
 
+```bash
+dsh plugin --profile web add dsh-runwatch
+```
+
 Use DeepSeek Harness 0.4.0-rc.1. Choose the profile you run, close it before installation, then restart it. Each profile has its own plugin list.
 
 ```bash
-dsh plugin --profile web add dsh-runwatch@0.1.0
+dsh plugin --profile web add dsh-runwatch@0.1.1
 ```
 
 For Desktop, start it once, quit it fully, then install into its desktop profile.
 
 ```bash
-dsh plugin --profile desktop add dsh-runwatch@0.1.0
+dsh plugin --profile desktop add dsh-runwatch@0.1.1
 ```
 
-If your registry has not picked up the release or your package manager delays new versions, download the [release archive](https://github.com/gifts1912/runwatch/releases/download/v0.1.0/dsh-runwatch-0.1.0.tgz). From the folder containing that file, run the following command for the web profile. Replace web with desktop for the desktop application.
+If your registry has not picked up the release or your package manager delays new versions, download the [release archive](https://github.com/gifts1912/runwatch/releases/download/v0.1.1/dsh-runwatch-0.1.1.tgz). From the folder containing that file, run the following command for the web profile. Replace web with desktop for the desktop application.
 
 ```bash
-dsh plugin --profile web add ./dsh-runwatch-0.1.0.tgz
+dsh plugin --profile web add ./dsh-runwatch-0.1.1.tgz
 ```
+
+![RunWatch demo](assets/demo-runwatch-en.gif)
 
 ## Features
 
@@ -79,3 +85,22 @@ dsh plugin --profile web remove dsh-runwatch
 ## Distribution
 
 The prebuilt Harness plugin is in [packages/harness](packages/harness). See [license terms](packages/harness/LICENSE.md). This independent plugin is published by Zhiyuan Vision.
+
+## Local MCP and CLI
+
+Node.js 24 or newer is required. Inspect the command list before using real files. Run this in a directory you control.
+
+```bash
+npx -y runwatch-mcp@0.1.1 describe
+npx -y runwatch-mcp@0.1.1 serve --open
+```
+
+Use `npx -y runwatch-mcp@0.1.1 mcp` for stdio. To register with one of Cursor, Claude Code or Codex, use `npx -y runwatch-mcp@0.1.1 install --hosts cursor`, substituting `claude-code` or `codex` as needed. Use `uninstall` with the same host to remove registration. The local panel uses paths relative to the current workspace. Confirm any writes in the panel. The standalone CLI cannot observe live Harness sessions. Skill-only installations have no direct access to your computer.
+
+## 本机使用
+
+在自己的测试工作区中运行，先试用内置示例。需要实时会话的功能只能在支持的 Harness 宿主内使用，独立模式仅处理已提供的本地资料或离线记录。确认写入前请核对范围和目标目录。不要将凭据、私人会话或原始名单粘贴到外部服务。遇到问题时请在 [Issues](https://github.com/gifts1912/runwatch/issues) 提供版本、复现步骤与脱敏示例。
+
+![RunWatch 中文示例](assets/demo-runwatch-zh.gif)
+
+[More local tools by Zhiyuan Vision](https://www.zhiyuanv.com/software.html?utm_source=github_crosspromo)

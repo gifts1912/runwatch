@@ -1,0 +1,80 @@
+{
+  "name": "runwatch",
+  "displayName": "Scheduled Task Monitor · RunWatch",
+  "displayNameShort": "Task Monitor · RunWatch",
+  "displayNameZh": "定时任务巡检 · RunWatch",
+  "displayNameMiniZh": "任务巡检·RunWatch",
+  "description": "Scheduled Task Monitor — Check scheduled reports against receipts and business dates. Separate delivery, execution, model and file evidence. Local processing on your computer.",
+  "descriptionZh": "定时任务巡检：核对计划回执和报表业务日，区分投递、执行、模型和文件证据。离线核对，不自动重跑，本机处理。",
+  "capabilities": [
+    "Check scheduled reports against receipts and business dates",
+    "Separate delivery, execution, model and file evidence",
+    "Process files locally without uploading source data"
+  ],
+  "capabilitiesZh": [
+    "核对计划回执和报表业务日",
+    "区分投递、执行、模型和文件证据",
+    "离线核对，不自动重跑，在本机处理"
+  ],
+  "keywords": [
+    "runwatch",
+    "定时任务巡检",
+    "任务巡检",
+    "Scheduled Task Monitor",
+    "schedule",
+    "cron",
+    "monitor",
+    "report",
+    "automation",
+    "calendar",
+    "workflow",
+    "audit",
+    "timezone",
+    "alert",
+    "deepseek-harness",
+    "dsh-plugin",
+    "mcp-server",
+    "mcp",
+    "local-first",
+    "typescript",
+    "codex",
+    "claude-code",
+    "cursor"
+  ],
+  "coreTerms": [
+    "任务巡检",
+    "Scheduled Task Monitor",
+    "Task Monitor",
+    "schedule"
+  ],
+  "githubTopics": [
+    "schedule",
+    "cron",
+    "monitor",
+    "report",
+    "automation",
+    "calendar",
+    "workflow",
+    "audit",
+    "timezone",
+    "alert",
+    "deepseek-harness",
+    "dsh-plugin",
+    "mcp-server",
+    "mcp",
+    "local-first",
+    "typescript",
+    "codex",
+    "claude-code",
+    "cursor",
+    "runwatch"
+  ],
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/runwatch.html",
+  "repository": "https://github.com/gifts1912/runwatch",
+  "category": "development"
+}
