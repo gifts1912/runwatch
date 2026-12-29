@@ -103,4 +103,14 @@ Use `npx -y runwatch-mcp@0.1.2 mcp` for stdio. To register with one of Cursor, C
 
 ![RunWatch 中文示例](assets/demo-runwatch-zh.gif)
 
+## DeepSeek Harness
+
+[定时任务显示成功，为什么日报没更新？](https://www.zhiyuanv.com/deepseek-harness-runwatch-plugin.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=runwatch) · [智能体运维](https://www.zhiyuanv.com/deepseek-harness-agents-workflows.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=runwatch)
+
+点击「体验示例」。先看投递、执行两项，再看下方的报表和行号。 示例已投递、执行成功，但第 2 行的日期过期，最终核验未通过。
+
+[Why is yesterday’s report still there after a successful run?](https://www.zhiyuanv.com/en/deepseek-harness-runwatch-plugin.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=runwatch) · [Agent operations](https://www.zhiyuanv.com/en/deepseek-harness-agents-workflows.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=runwatch)
+
+Run the built-in example and compare delivery and execution with the report row below them. Delivery and execution succeed. Row 2 is stale, so verification fails.
+
 [More local tools by Zhiyuan Vision](https://www.zhiyuanv.com/software.html?utm_source=github_crosspromo)
