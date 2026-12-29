@@ -1,0 +1,20 @@
+{
+  "name": "runwatch",
+  "version": "0.1.1",
+  "description": "Scheduled Task Monitor — Check scheduled reports against receipts and business dates. Separate delivery, execution, model and file evidence. Local processing on your computer.",
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/runwatch.html",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "repository": "https://github.com/gifts1912/runwatch",
+  "mcpServers": "./mcp.json",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Scheduled Task Monitor · RunWatch",
+    "shortDescription": "Scheduled Task Monitor — Check scheduled reports against receipts and business dates. Separate delivery, execution, model and file evidence. Local processing on your computer.",
+    "category": "Productivity",
+    "developerName": "Zhiyuan Vision"
+  }
+}

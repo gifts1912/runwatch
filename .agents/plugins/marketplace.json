@@ -1,0 +1,21 @@
+{
+  "name": "runwatch-marketplace",
+  "owner": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com"
+  },
+  "plugins": [
+    {
+      "name": "runwatch",
+      "source": {
+        "source": "local",
+        "path": "./packages/agent"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
