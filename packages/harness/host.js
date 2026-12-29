@@ -25491,7 +25491,21 @@ function createWork(w, o) {
   const store = new Store(o.home, JSON.stringify([root, o.scope ?? "standalone"]));
   const runtime = o.host;
   async function call(name2, body, local = false, signal = new AbortController().signal) {
+    let pathField;
     try {
+      let workspacePath2 = function(value, directory = false) {
+        try {
+          return confined(root, value, directory);
+        } catch (err2) {
+          if (local && x2.success)
+            pathField = Object.keys(a.schema.shape).find((k) => {
+              const input2 = x2.data[k];
+              return input2 === value || Array.isArray(input2) && input2.includes(value) || k === "configRefs" && Array.isArray(input2) && input2.some((v) => x2.data.projectRef + "/" + v === value);
+            });
+          throw err2;
+        }
+      };
+      var workspacePath = workspacePath2;
       check2(Object.hasOwn(w.actions, name2), "UNKNOWN_ACTION");
       const a = w.actions[name2];
       check2(!a.local || local, "LOCAL_ONLY");
@@ -25501,15 +25515,16 @@ function createWork(w, o) {
       if (runtime?.validate)
         check2(await runtime.validate().catch(() => false), "OUT_OF_SCOPE");
       const x2 = a.schema.safeParse(body);
-      check2(x2.success);
+      if (!x2.success)
+        throw x2.error;
       const ctx = {
         root,
         store,
         local,
         signal,
         host: o.host,
-        read: (p) => readFileSync2(confined(root, p)),
-        dir: (p) => confined(root, p, true),
+        read: (p) => readFileSync2(workspacePath2(p)),
+        dir: (p) => workspacePath2(p, true),
         allow: async (key) => {
           if (o.account)
             check2(await o.account.allowed(key === void 0 ? void 0 : useKey(hash2(key))), "PRO_REQUIRED");
@@ -25526,7 +25541,7 @@ function createWork(w, o) {
     } catch (e) {
       const code = e instanceof Failure ? e.message : e instanceof SyntaxError || e instanceof external_exports.ZodError ? "INVALID_INPUT" : e?.code === "ENOENT" ? "NOT_FOUND" : "PROCESS_FAILED";
       const issue2 = local && e instanceof external_exports.ZodError ? e.issues[0] : void 0;
-      const detail = issue2 && {
+      const detail = pathField ? { field: pathField, reason: code } : issue2 && {
         field: issue2.path.filter((x2) => typeof x2 === "string").join("."),
         row: typeof issue2.path[0] === "number" ? issue2.path[0] + 1 : void 0,
         reason: issue2.code
@@ -27891,6 +27906,7 @@ var evidence = external_exports.strictObject({
   actualModel: opt,
   writeDigest: opt,
   inspectedDigest: opt,
+  attribution: external_exports.enum(["SHARED_TURN", "OPAQUE_WRITE", "INCOMPLETE_WRITE"]).optional(),
   gap: external_exports.boolean()
 });
 function businessDate(r, at) {
@@ -27913,7 +27929,8 @@ function evaluate(r, e, now, data, digest) {
   const day = businessDate(r, e.scheduledAt);
   const delivery = e.messageId && e.sessionId ? "DELIVERED" : e.gap ? "GAP" : e.messageId ? "UNKNOWN" : now >= Date.parse(e.scheduledAt) + r.graceMinutes * 6e4 ? "MISSING" : "WAITING";
   const linked = delivery === "DELIVERED" && !!e.turnId;
-  const execution = linked ? e.terminal?.toUpperCase() ?? "UNKNOWN" : "UNKNOWN";
+  const turnExecution = linked ? e.terminal?.toUpperCase() ?? "UNKNOWN" : "UNKNOWN";
+  const execution = e.attribution === "SHARED_TURN" ? "UNKNOWN" : turnExecution;
   const model = !r.model ? "OPTIONAL" : !linked || !e.actualModel ? "UNKNOWN" : e.actualModel === r.model ? "MATCH" : "MISMATCH";
   let artifact = "NOT_FOUND", rows = 0, line;
   if (data) {
@@ -27928,13 +27945,15 @@ function evaluate(r, e, now, data, digest) {
       return v !== day;
     });
     line = bad?.line;
-    artifact = keys.some((k) => !g.fields.includes(k)) ? "HEADER" : g.rows.some((x2) => keys.some((k) => x2.uncertain.includes(k))) ? "UNVERIFIED" : rows < r.minRows ? "ROWS" : bad ? "STALE" : linked && digest && e.writeDigest === digest && (!e.inspectedDigest || e.inspectedDigest === digest) ? "MATCH" : "UNATTRIBUTED";
+    artifact = keys.some((k) => !g.fields.includes(k)) ? "HEADER" : g.rows.some((x2) => keys.some((k) => x2.uncertain.includes(k))) ? "UNVERIFIED" : rows < r.minRows ? "ROWS" : bad ? "STALE" : linked && !e.attribution && digest && e.writeDigest === digest && (!e.inspectedDigest || e.inspectedDigest === digest) ? "MATCH" : "UNATTRIBUTED";
   }
   const verified = execution === "SUCCESS" && artifact === "MATCH" && ["OPTIONAL", "MATCH"].includes(model);
   return {
     businessDate: day,
     delivery,
     execution,
+    turnExecution,
+    attribution: e.attribution,
     model,
     artifact,
     rows,
@@ -28002,7 +28021,7 @@ function sessionEvidence(events, messageId, root, path2) {
   if (batch.some(
     (x2) => x2.type === "user/message" && x2 !== hits[0] && !["runtime-context", "skill-catalog", "time-context", "ptc-mode"].includes(x2.data.source?.kind ?? "")
   ))
-    return {};
+    return { ...linked, attribution: "SHARED_TURN" };
   const assistants = batch.filter((x2) => x2.type === "assistant/message").map((x2) => x2.data.message?.source);
   const model = assistants[0]?.model;
   const facts = {
@@ -28011,32 +28030,48 @@ function sessionEvidence(events, messageId, root, path2) {
   };
   if (terminal !== "success") return facts;
   const target = resolve(root, path2);
-  let digest;
+  const uncertain = { ...facts, attribution: "INCOMPLETE_WRITE" };
+  const calls = batch.filter((x2) => x2.type === "tool/call");
+  const resultsById = /* @__PURE__ */ new Map();
   for (const x2 of batch) {
-    if (x2.type !== "tool/call") continue;
+    if (x2.type !== "tool/result") continue;
+    const id = x2.data.message?.toolCallId;
+    if (!id || resultsById.has(id)) return uncertain;
+    resultsById.set(id, x2);
+  }
+  if (resultsById.size !== calls.length) return uncertain;
+  let digest, opaqueEnd = -1, lastWrite = -1;
+  for (const x2 of calls) {
     const d = x2.data;
-    if (x2.seq <= hits[0].seq || d.turn !== turn || !d.callId || d.step === void 0) return facts;
-    const results = batch.filter((r) => r.type === "tool/result" && r.data.message?.toolCallId === d.callId);
-    if (results.length !== 1 || results[0].seq <= x2.seq || batch.filter((c) => c.type === "tool/call" && c.data.callId === d.callId).length !== 1)
-      return facts;
-    const result = results[0].data;
+    if (x2.seq <= hits[0].seq || d.turn !== turn || !d.callId || d.step === void 0) return uncertain;
+    const row = resultsById.get(d.callId);
+    if (!row || row.seq <= x2.seq) return uncertain;
+    resultsById.delete(d.callId);
+    const result = row.data;
     if (result.turn !== turn || result.step !== d.step || result.message?.source?.kind !== "tool" || result.message.source.callId !== d.callId || result.message.isError !== false)
-      return facts;
+      return uncertain;
     if (d.name === "read") continue;
-    if (d.name !== "write" || typeof d.arguments !== "string") return facts;
+    if (d.name !== "write") {
+      opaqueEnd = Math.max(opaqueEnd, row.seq);
+      continue;
+    }
+    if (typeof d.arguments !== "string") return uncertain;
     let args2;
     try {
       args2 = write.safeParse(JSON.parse(d.arguments));
     } catch {
-      return facts;
+      return uncertain;
     }
     const meta3 = operation.safeParse(result.meta);
-    if (!args2.success || !meta3.success || resolve(root, args2.data.file_path) !== resolve(root, meta3.data.path)) return facts;
+    if (!args2.success || !meta3.success || resolve(root, args2.data.file_path) !== resolve(root, meta3.data.path))
+      return uncertain;
     if (resolve(root, meta3.data.path) !== target) continue;
-    if (digest) return facts;
+    if (digest) return uncertain;
+    lastWrite = x2.seq;
     digest = hash2(Buffer.from(args2.data.content, "utf8"));
   }
-  return { ...facts, writeDigest: digest };
+  if (opaqueEnd >= 0 && opaqueEnd >= lastWrite) return { ...facts, attribution: "OPAQUE_WRITE" };
+  return digest ? { ...facts, writeDigest: digest } : uncertain;
 }
 
 // src/work.ts
@@ -28082,7 +28117,7 @@ async function inspect(c, x2, save = false, receipt) {
     rev: r.rev,
     observedThrough: now,
     history,
-    ack: past?.artifact === result.artifact && past?.execution === result.execution && past?.model === result.model ? past?.ack : false
+    ack: past?.artifact === result.artifact && past?.execution === result.execution && past?.model === result.model && past?.turnExecution === result.turnExecution && past?.attribution === result.attribution && past?.delivery === result.delivery ? past?.ack : false
   };
   c.store.put("ledger", [entry, ...list2.filter((i2) => i2 !== past)].slice(0, 5e3), "all");
   return entry;
@@ -28231,7 +28266,7 @@ import { join as join5 } from "node:path";
 // package.json
 var package_default = {
   name: "runwatch",
-  version: "0.1.1",
+  version: "0.1.2",
   private: true,
   type: "module",
   description: "\u5B9A\u65F6\u4EFB\u52A1\u5DE1\u68C0\uFF1A\u6838\u5BF9\u8BA1\u5212\u56DE\u6267\u548C\u62A5\u8868\u4E1A\u52A1\u65E5\uFF0C\u533A\u5206\u6295\u9012\u3001\u6267\u884C\u3001\u6A21\u578B\u548C\u6587\u4EF6\u8BC1\u636E\u3002\u79BB\u7EBF\u6838\u5BF9\uFF0C\u4E0D\u81EA\u52A8\u91CD\u8DD1\uFF0C\u672C\u673A\u5904\u7406\u3002",
