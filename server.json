@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/runwatch",
   "title": "Scheduled Task Monitor · RunWatch",
   "description": "Scheduled Task Monitor — Check scheduled reports against receipts and business dates",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "websiteUrl": "https://zhiyuanv.com/runwatch.html",
   "repository": {
     "url": "https://github.com/gifts1912/runwatch",
@@ -22,7 +22,7 @@
     {
       "registryType": "npm",
       "identifier": "runwatch-mcp",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "transport": {
         "type": "stdio"
       },
