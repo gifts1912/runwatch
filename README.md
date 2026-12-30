@@ -194,3 +194,10 @@ Free and paid DeepSeek Harness / VS Code / Cursor / Claude Code plugins from the
 
 </details>
 <!-- related-plugins:end -->
+
+
+## Pro annual pass · Pro 年会员
+
+免费预览。显示异常总数、任务是否执行、报表是否过期。展开最近 1 条异常的完整回执。Pro 可查看第 2 条及后续异常的回执、模型和文件证据。 **¥29.9/年**，仅本插件有效，到期不自动续费。在插件面板开通或恢复，受限宿主只提供恢复入口。
+
+One full incident receipt free. Pro shows all execution and file evidence. **CNY 29.9/year** for RunWatch only. No automatic renewal. Open the plugin panel to purchase or restore access. Some hosts support restoration only.
