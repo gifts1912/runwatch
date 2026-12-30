@@ -33,9 +33,9 @@ var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__ge
   mod
 ));
 
-// ../../node_modules/xmlchars/xml/1.0/ed5.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/xmlchars/xml/1.0/ed5.js
 var require_ed5 = __commonJS({
-  "../../node_modules/xmlchars/xml/1.0/ed5.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/xmlchars/xml/1.0/ed5.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.CHAR = "	\n\r -\uD7FF\uE000-\uFFFD\u{10000}-\u{10FFFF}";
@@ -72,9 +72,9 @@ var require_ed5 = __commonJS({
   }
 });
 
-// ../../node_modules/xmlchars/xml/1.1/ed2.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/xmlchars/xml/1.1/ed2.js
 var require_ed2 = __commonJS({
-  "../../node_modules/xmlchars/xml/1.1/ed2.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/xmlchars/xml/1.1/ed2.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.CHAR = "-\uD7FF\uE000-\uFFFD\u{10000}-\u{10FFFF}";
@@ -121,9 +121,9 @@ var require_ed2 = __commonJS({
   }
 });
 
-// ../../node_modules/xmlchars/xmlns/1.0/ed3.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/xmlchars/xmlns/1.0/ed3.js
 var require_ed3 = __commonJS({
-  "../../node_modules/xmlchars/xmlns/1.0/ed3.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/xmlchars/xmlns/1.0/ed3.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.NC_NAME_START_CHAR = "A-Z_a-z\xC0-\xD6\xD8-\xF6\xF8-\u02FF\u0370-\u037D\u037F-\u1FFF\u200C-\u200D\u2070-\u218F\u2C00-\u2FEF\u3001-\uD7FF\uF900-\uFDCF\uFDF0-\uFFFD\u{10000}-\u{EFFFF}";
@@ -142,9 +142,9 @@ var require_ed3 = __commonJS({
   }
 });
 
-// ../../node_modules/saxes/saxes.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/saxes/saxes.js
 var require_saxes = __commonJS({
-  "../../node_modules/saxes/saxes.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/saxes/saxes.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.SaxesParser = exports2.EVENTS = void 0;
@@ -1941,9 +1941,9 @@ var require_saxes = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/compile/codegen/code.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/compile/codegen/code.js
 var require_code = __commonJS({
-  "node_modules/ajv/dist/compile/codegen/code.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/compile/codegen/code.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.regexpCode = exports2.getEsmExportName = exports2.getProperty = exports2.safeStringify = exports2.stringify = exports2.strConcat = exports2.addCodeArg = exports2.str = exports2._ = exports2.nil = exports2._Code = exports2.Name = exports2.IDENTIFIER = exports2._CodeOrName = void 0;
@@ -2095,9 +2095,9 @@ var require_code = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/compile/codegen/scope.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/compile/codegen/scope.js
 var require_scope = __commonJS({
-  "node_modules/ajv/dist/compile/codegen/scope.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/compile/codegen/scope.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.ValueScope = exports2.ValueScopeName = exports2.Scope = exports2.varKinds = exports2.UsedValueState = void 0;
@@ -2240,9 +2240,9 @@ var require_scope = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/compile/codegen/index.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/compile/codegen/index.js
 var require_codegen = __commonJS({
-  "node_modules/ajv/dist/compile/codegen/index.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/compile/codegen/index.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.or = exports2.and = exports2.not = exports2.CodeGen = exports2.operators = exports2.varKinds = exports2.ValueScopeName = exports2.ValueScope = exports2.Scope = exports2.Name = exports2.regexpCode = exports2.stringify = exports2.getProperty = exports2.nil = exports2.strConcat = exports2.str = exports2._ = void 0;
@@ -2960,9 +2960,9 @@ var require_codegen = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/compile/util.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/compile/util.js
 var require_util = __commonJS({
-  "node_modules/ajv/dist/compile/util.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/compile/util.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.checkStrictMode = exports2.getErrorPath = exports2.Type = exports2.useFunc = exports2.setEvaluated = exports2.evaluatedPropsToName = exports2.mergeEvaluated = exports2.eachItem = exports2.unescapeJsonPointer = exports2.escapeJsonPointer = exports2.escapeFragment = exports2.unescapeFragment = exports2.schemaRefOrVal = exports2.schemaHasRulesButRef = exports2.schemaHasRules = exports2.checkUnknownRules = exports2.alwaysValidSchema = exports2.toHash = void 0;
@@ -3127,9 +3127,9 @@ var require_util = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/compile/names.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/compile/names.js
 var require_names = __commonJS({
-  "node_modules/ajv/dist/compile/names.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/compile/names.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var codegen_1 = require_codegen();
@@ -3166,9 +3166,9 @@ var require_names = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/compile/errors.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/compile/errors.js
 var require_errors = __commonJS({
-  "node_modules/ajv/dist/compile/errors.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/compile/errors.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.extendErrors = exports2.resetErrorsCount = exports2.reportExtraError = exports2.reportError = exports2.keyword$DataError = exports2.keywordError = void 0;
@@ -3288,9 +3288,9 @@ var require_errors = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/compile/validate/boolSchema.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/compile/validate/boolSchema.js
 var require_boolSchema = __commonJS({
-  "node_modules/ajv/dist/compile/validate/boolSchema.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/compile/validate/boolSchema.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.boolOrEmptySchema = exports2.topBoolOrEmptySchema = void 0;
@@ -3339,9 +3339,9 @@ var require_boolSchema = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/compile/rules.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/compile/rules.js
 var require_rules = __commonJS({
-  "node_modules/ajv/dist/compile/rules.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/compile/rules.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.getRules = exports2.isJSONType = void 0;
@@ -3370,9 +3370,9 @@ var require_rules = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/compile/validate/applicability.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/compile/validate/applicability.js
 var require_applicability = __commonJS({
-  "node_modules/ajv/dist/compile/validate/applicability.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/compile/validate/applicability.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.shouldUseRule = exports2.shouldUseGroup = exports2.schemaHasRulesForType = void 0;
@@ -3393,9 +3393,9 @@ var require_applicability = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/compile/validate/dataType.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/compile/validate/dataType.js
 var require_dataType = __commonJS({
-  "node_modules/ajv/dist/compile/validate/dataType.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/compile/validate/dataType.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.reportTypeError = exports2.checkDataTypes = exports2.checkDataType = exports2.coerceAndCheckDataType = exports2.getJSONTypes = exports2.getSchemaTypes = exports2.DataType = void 0;
@@ -3577,9 +3577,9 @@ var require_dataType = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/compile/validate/defaults.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/compile/validate/defaults.js
 var require_defaults = __commonJS({
-  "node_modules/ajv/dist/compile/validate/defaults.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/compile/validate/defaults.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.assignDefaults = void 0;
@@ -3614,9 +3614,9 @@ var require_defaults = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/code.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/code.js
 var require_code2 = __commonJS({
-  "node_modules/ajv/dist/vocabularies/code.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/code.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.validateUnion = exports2.validateArray = exports2.usePattern = exports2.callValidateCode = exports2.schemaProperties = exports2.allSchemaProperties = exports2.noPropertyInData = exports2.propertyInData = exports2.isOwnProperty = exports2.hasPropFunc = exports2.reportMissingProp = exports2.checkMissingProp = exports2.checkReportMissingProp = void 0;
@@ -3747,9 +3747,9 @@ var require_code2 = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/compile/validate/keyword.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/compile/validate/keyword.js
 var require_keyword = __commonJS({
-  "node_modules/ajv/dist/compile/validate/keyword.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/compile/validate/keyword.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.validateKeywordUsage = exports2.validSchemaType = exports2.funcKeywordCode = exports2.macroKeywordCode = void 0;
@@ -3865,9 +3865,9 @@ var require_keyword = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/compile/validate/subschema.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/compile/validate/subschema.js
 var require_subschema = __commonJS({
-  "node_modules/ajv/dist/compile/validate/subschema.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/compile/validate/subschema.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.extendSubschemaMode = exports2.extendSubschemaData = exports2.getSubschema = void 0;
@@ -3948,9 +3948,9 @@ var require_subschema = __commonJS({
   }
 });
 
-// node_modules/fast-deep-equal/index.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/fast-deep-equal/index.js
 var require_fast_deep_equal = __commonJS({
-  "node_modules/fast-deep-equal/index.js"(exports2, module2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/fast-deep-equal/index.js"(exports2, module2) {
     "use strict";
     module2.exports = function equal(a, b) {
       if (a === b) return true;
@@ -3983,9 +3983,9 @@ var require_fast_deep_equal = __commonJS({
   }
 });
 
-// node_modules/json-schema-traverse/index.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/json-schema-traverse/index.js
 var require_json_schema_traverse = __commonJS({
-  "node_modules/json-schema-traverse/index.js"(exports2, module2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/json-schema-traverse/index.js"(exports2, module2) {
     "use strict";
     var traverse = module2.exports = function(schema, opts, cb) {
       if (typeof opts == "function") {
@@ -4071,9 +4071,9 @@ var require_json_schema_traverse = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/compile/resolve.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/compile/resolve.js
 var require_resolve = __commonJS({
-  "node_modules/ajv/dist/compile/resolve.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/compile/resolve.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.getSchemaRefs = exports2.resolveUrl = exports2.normalizeId = exports2._getFullPath = exports2.getFullPath = exports2.inlineRef = void 0;
@@ -4227,9 +4227,9 @@ var require_resolve = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/compile/validate/index.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/compile/validate/index.js
 var require_validate = __commonJS({
-  "node_modules/ajv/dist/compile/validate/index.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/compile/validate/index.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.getData = exports2.KeywordCxt = exports2.validateFunctionCode = void 0;
@@ -4735,9 +4735,9 @@ var require_validate = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/runtime/validation_error.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/runtime/validation_error.js
 var require_validation_error = __commonJS({
-  "node_modules/ajv/dist/runtime/validation_error.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/runtime/validation_error.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var ValidationError = class extends Error {
@@ -4751,9 +4751,9 @@ var require_validation_error = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/compile/ref_error.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/compile/ref_error.js
 var require_ref_error = __commonJS({
-  "node_modules/ajv/dist/compile/ref_error.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/compile/ref_error.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var resolve_1 = require_resolve();
@@ -4768,9 +4768,9 @@ var require_ref_error = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/compile/index.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/compile/index.js
 var require_compile = __commonJS({
-  "node_modules/ajv/dist/compile/index.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/compile/index.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.resolveSchema = exports2.getCompilingSchema = exports2.resolveRef = exports2.compileSchema = exports2.SchemaEnv = void 0;
@@ -4992,9 +4992,9 @@ var require_compile = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/refs/data.json
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/refs/data.json
 var require_data = __commonJS({
-  "node_modules/ajv/dist/refs/data.json"(exports2, module2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/refs/data.json"(exports2, module2) {
     module2.exports = {
       $id: "https://raw.githubusercontent.com/ajv-validator/ajv/master/lib/refs/data.json#",
       description: "Meta-schema for $data reference (JSON AnySchema extension proposal)",
@@ -5011,9 +5011,9 @@ var require_data = __commonJS({
   }
 });
 
-// node_modules/fast-uri/lib/utils.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/fast-uri/lib/utils.js
 var require_utils = __commonJS({
-  "node_modules/fast-uri/lib/utils.js"(exports2, module2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/fast-uri/lib/utils.js"(exports2, module2) {
     "use strict";
     var isUUID = RegExp.prototype.test.bind(/^[\da-f]{8}-[\da-f]{4}-[\da-f]{4}-[\da-f]{4}-[\da-f]{12}$/iu);
     var isIPv4 = RegExp.prototype.test.bind(/^(?:(?:25[0-5]|2[0-4]\d|1\d{2}|[1-9]\d|\d)\.){3}(?:25[0-5]|2[0-4]\d|1\d{2}|[1-9]\d|\d)$/u);
@@ -5545,9 +5545,9 @@ var require_utils = __commonJS({
   }
 });
 
-// node_modules/fast-uri/lib/schemes.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/fast-uri/lib/schemes.js
 var require_schemes = __commonJS({
-  "node_modules/fast-uri/lib/schemes.js"(exports2, module2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/fast-uri/lib/schemes.js"(exports2, module2) {
     "use strict";
     var { isUUID } = require_utils();
     var URN_REG = /^([\da-z][\d\-a-z]{0,31}):((?:[\w!$'()*+,\-./:;=@]|%[\da-f]{2})+)$/iu;
@@ -5756,9 +5756,9 @@ var require_schemes = __commonJS({
   }
 });
 
-// node_modules/fast-uri/index.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/fast-uri/index.js
 var require_fast_uri = __commonJS({
-  "node_modules/fast-uri/index.js"(exports2, module2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/fast-uri/index.js"(exports2, module2) {
     "use strict";
     var { normalizeIPv6, removeDotSegments, removeDotSegmentsRelative, recomposeAuthority, normalizePercentEncoding, normalizePathEncoding, serializePathEncoding, normalizeQueryFragmentEncoding, encodeQuery, encodeFragment, reescapeHostDelimiters, isIPv4, nonSimpleDomain } = require_utils();
     var { SCHEMES, getSchemeHandler } = require_schemes();
@@ -6186,9 +6186,9 @@ var require_fast_uri = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/runtime/uri.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/runtime/uri.js
 var require_uri = __commonJS({
-  "node_modules/ajv/dist/runtime/uri.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/runtime/uri.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var uri = require_fast_uri();
@@ -6197,9 +6197,9 @@ var require_uri = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/core.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/core.js
 var require_core = __commonJS({
-  "node_modules/ajv/dist/core.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/core.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.CodeGen = exports2.Name = exports2.nil = exports2.stringify = exports2.str = exports2._ = exports2.KeywordCxt = void 0;
@@ -6808,9 +6808,9 @@ var require_core = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/core/id.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/core/id.js
 var require_id = __commonJS({
-  "node_modules/ajv/dist/vocabularies/core/id.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/core/id.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var def = {
@@ -6823,9 +6823,9 @@ var require_id = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/core/ref.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/core/ref.js
 var require_ref = __commonJS({
-  "node_modules/ajv/dist/vocabularies/core/ref.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/core/ref.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.callRef = exports2.getValidate = void 0;
@@ -6945,9 +6945,9 @@ var require_ref = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/core/index.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/core/index.js
 var require_core2 = __commonJS({
-  "node_modules/ajv/dist/vocabularies/core/index.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/core/index.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var id_1 = require_id();
@@ -6966,9 +6966,9 @@ var require_core2 = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/validation/limitNumber.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/validation/limitNumber.js
 var require_limitNumber = __commonJS({
-  "node_modules/ajv/dist/vocabularies/validation/limitNumber.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/validation/limitNumber.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var codegen_1 = require_codegen();
@@ -6998,9 +6998,9 @@ var require_limitNumber = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/validation/multipleOf.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/validation/multipleOf.js
 var require_multipleOf = __commonJS({
-  "node_modules/ajv/dist/vocabularies/validation/multipleOf.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/validation/multipleOf.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var codegen_1 = require_codegen();
@@ -7026,9 +7026,9 @@ var require_multipleOf = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/runtime/ucs2length.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/runtime/ucs2length.js
 var require_ucs2length = __commonJS({
-  "node_modules/ajv/dist/runtime/ucs2length.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/runtime/ucs2length.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     function ucs2length(str) {
@@ -7052,9 +7052,9 @@ var require_ucs2length = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/validation/limitLength.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/validation/limitLength.js
 var require_limitLength = __commonJS({
-  "node_modules/ajv/dist/vocabularies/validation/limitLength.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/validation/limitLength.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var codegen_1 = require_codegen();
@@ -7084,9 +7084,9 @@ var require_limitLength = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/validation/pattern.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/validation/pattern.js
 var require_pattern = __commonJS({
-  "node_modules/ajv/dist/vocabularies/validation/pattern.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/validation/pattern.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var code_1 = require_code2();
@@ -7121,9 +7121,9 @@ var require_pattern = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/validation/limitProperties.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/validation/limitProperties.js
 var require_limitProperties = __commonJS({
-  "node_modules/ajv/dist/vocabularies/validation/limitProperties.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/validation/limitProperties.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var codegen_1 = require_codegen();
@@ -7150,9 +7150,9 @@ var require_limitProperties = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/validation/required.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/validation/required.js
 var require_required = __commonJS({
-  "node_modules/ajv/dist/vocabularies/validation/required.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/validation/required.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var code_1 = require_code2();
@@ -7232,9 +7232,9 @@ var require_required = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/validation/limitItems.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/validation/limitItems.js
 var require_limitItems = __commonJS({
-  "node_modules/ajv/dist/vocabularies/validation/limitItems.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/validation/limitItems.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var codegen_1 = require_codegen();
@@ -7261,9 +7261,9 @@ var require_limitItems = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/runtime/equal.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/runtime/equal.js
 var require_equal = __commonJS({
-  "node_modules/ajv/dist/runtime/equal.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/runtime/equal.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var equal = require_fast_deep_equal();
@@ -7272,9 +7272,9 @@ var require_equal = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/validation/uniqueItems.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/validation/uniqueItems.js
 var require_uniqueItems = __commonJS({
-  "node_modules/ajv/dist/vocabularies/validation/uniqueItems.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/validation/uniqueItems.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var dataType_1 = require_dataType();
@@ -7339,9 +7339,9 @@ var require_uniqueItems = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/validation/const.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/validation/const.js
 var require_const = __commonJS({
-  "node_modules/ajv/dist/vocabularies/validation/const.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/validation/const.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var codegen_1 = require_codegen();
@@ -7368,9 +7368,9 @@ var require_const = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/validation/enum.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/validation/enum.js
 var require_enum = __commonJS({
-  "node_modules/ajv/dist/vocabularies/validation/enum.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/validation/enum.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var codegen_1 = require_codegen();
@@ -7417,9 +7417,9 @@ var require_enum = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/validation/index.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/validation/index.js
 var require_validation = __commonJS({
-  "node_modules/ajv/dist/vocabularies/validation/index.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/validation/index.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var limitNumber_1 = require_limitNumber();
@@ -7455,9 +7455,9 @@ var require_validation = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/applicator/additionalItems.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/applicator/additionalItems.js
 var require_additionalItems = __commonJS({
-  "node_modules/ajv/dist/vocabularies/applicator/additionalItems.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/applicator/additionalItems.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.validateAdditionalItems = void 0;
@@ -7508,9 +7508,9 @@ var require_additionalItems = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/applicator/items.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/applicator/items.js
 var require_items = __commonJS({
-  "node_modules/ajv/dist/vocabularies/applicator/items.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/applicator/items.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.validateTuple = void 0;
@@ -7565,9 +7565,9 @@ var require_items = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/applicator/prefixItems.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/applicator/prefixItems.js
 var require_prefixItems = __commonJS({
-  "node_modules/ajv/dist/vocabularies/applicator/prefixItems.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/applicator/prefixItems.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var items_1 = require_items();
@@ -7582,9 +7582,9 @@ var require_prefixItems = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/applicator/items2020.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/applicator/items2020.js
 var require_items2020 = __commonJS({
-  "node_modules/ajv/dist/vocabularies/applicator/items2020.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/applicator/items2020.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var codegen_1 = require_codegen();
@@ -7617,9 +7617,9 @@ var require_items2020 = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/applicator/contains.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/applicator/contains.js
 var require_contains = __commonJS({
-  "node_modules/ajv/dist/vocabularies/applicator/contains.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/applicator/contains.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var codegen_1 = require_codegen();
@@ -7711,9 +7711,9 @@ var require_contains = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/applicator/dependencies.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/applicator/dependencies.js
 var require_dependencies = __commonJS({
-  "node_modules/ajv/dist/vocabularies/applicator/dependencies.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/applicator/dependencies.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.validateSchemaDeps = exports2.validatePropertyDeps = exports2.error = void 0;
@@ -7805,9 +7805,9 @@ var require_dependencies = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/applicator/propertyNames.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/applicator/propertyNames.js
 var require_propertyNames = __commonJS({
-  "node_modules/ajv/dist/vocabularies/applicator/propertyNames.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/applicator/propertyNames.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var codegen_1 = require_codegen();
@@ -7848,9 +7848,9 @@ var require_propertyNames = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/applicator/additionalProperties.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/applicator/additionalProperties.js
 var require_additionalProperties = __commonJS({
-  "node_modules/ajv/dist/vocabularies/applicator/additionalProperties.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/applicator/additionalProperties.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var code_1 = require_code2();
@@ -7954,9 +7954,9 @@ var require_additionalProperties = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/applicator/properties.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/applicator/properties.js
 var require_properties = __commonJS({
-  "node_modules/ajv/dist/vocabularies/applicator/properties.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/applicator/properties.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var validate_1 = require_validate();
@@ -8012,9 +8012,9 @@ var require_properties = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/applicator/patternProperties.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/applicator/patternProperties.js
 var require_patternProperties = __commonJS({
-  "node_modules/ajv/dist/vocabularies/applicator/patternProperties.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/applicator/patternProperties.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var code_1 = require_code2();
@@ -8086,9 +8086,9 @@ var require_patternProperties = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/applicator/not.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/applicator/not.js
 var require_not = __commonJS({
-  "node_modules/ajv/dist/vocabularies/applicator/not.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/applicator/not.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var util_1 = require_util();
@@ -8117,9 +8117,9 @@ var require_not = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/applicator/anyOf.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/applicator/anyOf.js
 var require_anyOf = __commonJS({
-  "node_modules/ajv/dist/vocabularies/applicator/anyOf.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/applicator/anyOf.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var code_1 = require_code2();
@@ -8134,9 +8134,9 @@ var require_anyOf = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/applicator/oneOf.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/applicator/oneOf.js
 var require_oneOf = __commonJS({
-  "node_modules/ajv/dist/vocabularies/applicator/oneOf.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/applicator/oneOf.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var codegen_1 = require_codegen();
@@ -8192,9 +8192,9 @@ var require_oneOf = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/applicator/allOf.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/applicator/allOf.js
 var require_allOf = __commonJS({
-  "node_modules/ajv/dist/vocabularies/applicator/allOf.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/applicator/allOf.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var util_1 = require_util();
@@ -8219,9 +8219,9 @@ var require_allOf = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/applicator/if.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/applicator/if.js
 var require_if = __commonJS({
-  "node_modules/ajv/dist/vocabularies/applicator/if.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/applicator/if.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var codegen_1 = require_codegen();
@@ -8288,9 +8288,9 @@ var require_if = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/applicator/thenElse.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/applicator/thenElse.js
 var require_thenElse = __commonJS({
-  "node_modules/ajv/dist/vocabularies/applicator/thenElse.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/applicator/thenElse.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var util_1 = require_util();
@@ -8306,9 +8306,9 @@ var require_thenElse = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/applicator/index.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/applicator/index.js
 var require_applicator = __commonJS({
-  "node_modules/ajv/dist/vocabularies/applicator/index.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/applicator/index.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var additionalItems_1 = require_additionalItems();
@@ -8354,9 +8354,9 @@ var require_applicator = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/format/format.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/format/format.js
 var require_format = __commonJS({
-  "node_modules/ajv/dist/vocabularies/format/format.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/format/format.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var codegen_1 = require_codegen();
@@ -8444,9 +8444,9 @@ var require_format = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/format/index.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/format/index.js
 var require_format2 = __commonJS({
-  "node_modules/ajv/dist/vocabularies/format/index.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/format/index.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var format_1 = require_format();
@@ -8455,9 +8455,9 @@ var require_format2 = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/metadata.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/metadata.js
 var require_metadata = __commonJS({
-  "node_modules/ajv/dist/vocabularies/metadata.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/metadata.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.contentVocabulary = exports2.metadataVocabulary = void 0;
@@ -8478,9 +8478,9 @@ var require_metadata = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/draft7.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/draft7.js
 var require_draft7 = __commonJS({
-  "node_modules/ajv/dist/vocabularies/draft7.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/draft7.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var core_1 = require_core2();
@@ -8500,9 +8500,9 @@ var require_draft7 = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/discriminator/types.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/discriminator/types.js
 var require_types = __commonJS({
-  "node_modules/ajv/dist/vocabularies/discriminator/types.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/discriminator/types.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.DiscrError = void 0;
@@ -8514,9 +8514,9 @@ var require_types = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/vocabularies/discriminator/index.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/discriminator/index.js
 var require_discriminator = __commonJS({
-  "node_modules/ajv/dist/vocabularies/discriminator/index.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/vocabularies/discriminator/index.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var codegen_1 = require_codegen();
@@ -8619,9 +8619,9 @@ var require_discriminator = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/refs/json-schema-draft-07.json
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/refs/json-schema-draft-07.json
 var require_json_schema_draft_07 = __commonJS({
-  "node_modules/ajv/dist/refs/json-schema-draft-07.json"(exports2, module2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/refs/json-schema-draft-07.json"(exports2, module2) {
     module2.exports = {
       $schema: "http://json-schema.org/draft-07/schema#",
       $id: "http://json-schema.org/draft-07/schema#",
@@ -8776,9 +8776,9 @@ var require_json_schema_draft_07 = __commonJS({
   }
 });
 
-// node_modules/ajv/dist/ajv.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/ajv.js
 var require_ajv = __commonJS({
-  "node_modules/ajv/dist/ajv.js"(exports2, module2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv/dist/ajv.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.MissingRefError = exports2.ValidationError = exports2.CodeGen = exports2.Name = exports2.nil = exports2.stringify = exports2.str = exports2._ = exports2.KeywordCxt = exports2.Ajv = void 0;
@@ -8846,9 +8846,9 @@ var require_ajv = __commonJS({
   }
 });
 
-// node_modules/ajv-formats/dist/formats.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv-formats/dist/formats.js
 var require_formats = __commonJS({
-  "node_modules/ajv-formats/dist/formats.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv-formats/dist/formats.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.formatNames = exports2.fastFormats = exports2.fullFormats = void 0;
@@ -9049,9 +9049,9 @@ var require_formats = __commonJS({
   }
 });
 
-// node_modules/ajv-formats/dist/limit.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv-formats/dist/limit.js
 var require_limit = __commonJS({
-  "node_modules/ajv-formats/dist/limit.js"(exports2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv-formats/dist/limit.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.formatLimitDefinition = void 0;
@@ -9121,9 +9121,9 @@ var require_limit = __commonJS({
   }
 });
 
-// node_modules/ajv-formats/dist/index.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv-formats/dist/index.js
 var require_dist = __commonJS({
-  "node_modules/ajv-formats/dist/index.js"(exports2, module2) {
+  "../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/ajv-formats/dist/index.js"(exports2, module2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     var formats_1 = require_formats();
@@ -9163,7 +9163,7 @@ var require_dist = __commonJS({
   }
 });
 
-// ../../node_modules/zod/v4/classic/external.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/classic/external.js
 var external_exports = {};
 __export(external_exports, {
   $brand: () => $brand,
@@ -9426,7 +9426,7 @@ __export(external_exports, {
   xor: () => xor
 });
 
-// ../../node_modules/zod/v4/core/index.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/core/index.js
 var core_exports2 = {};
 __export(core_exports2, {
   $ZodAny: () => $ZodAny,
@@ -9743,7 +9743,7 @@ __export(core_exports2, {
   withParser: () => withParser
 });
 
-// ../../node_modules/zod/v4/core/util.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/core/util.js
 var util_exports = {};
 __export(util_exports, {
   BIGINT_FORMAT_RANGES: () => BIGINT_FORMAT_RANGES,
@@ -10599,7 +10599,7 @@ function constantCatch(value) {
   return fn;
 }
 
-// ../../node_modules/zod/v4/core/core.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/core/core.js
 var _a;
 var NEVER = /* @__PURE__ */ Object.freeze({
   status: "aborted"
@@ -10721,7 +10721,7 @@ function config(newConfig) {
   return globalConfig;
 }
 
-// ../../node_modules/zod/v4/core/errors.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/core/errors.js
 function _getMessage() {
   const internals = this._zod;
   internals.message ?? (internals.message = JSON.stringify(internals.def, jsonStringifyReplacer, 2));
@@ -10913,7 +10913,7 @@ function prettifyError(error63) {
   return lines.join("\n");
 }
 
-// ../../node_modules/zod/v4/core/parse.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/core/parse.js
 function finalizeParams(callee, params) {
   return { callee: params?.callee ?? callee, Err: params?.Err };
 }
@@ -11073,7 +11073,7 @@ var _safeDecodeAsync = (_Err) => async (schema, value, _ctx) => {
 };
 var safeDecodeAsync = /* @__PURE__ */ _safeDecodeAsync($ZodRealError);
 
-// ../../node_modules/zod/v4/core/regexes.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/core/regexes.js
 var regexes_exports = {};
 __export(regexes_exports, {
   anyString: () => anyString,
@@ -11245,7 +11245,7 @@ var sha512_hex = /^[0-9a-fA-F]{128}$/;
 var sha512_base64 = /* @__PURE__ */ fixedBase64(86, "==");
 var sha512_base64url = /* @__PURE__ */ fixedBase64url(86);
 
-// ../../node_modules/zod/v4/core/checks.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/core/checks.js
 var $ZodCheck = /* @__PURE__ */ $constructor("$ZodCheck", (inst, def) => {
   var _a6;
   inst._zod ?? (inst._zod = {});
@@ -11721,7 +11721,7 @@ var $ZodCheckOverwrite = /* @__PURE__ */ $constructor("$ZodCheckOverwrite", (ins
   };
 });
 
-// ../../node_modules/zod/v4/core/doc.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/core/doc.js
 var Doc = class {
   constructor(args2 = [], closed2 = {}) {
     this.content = [];
@@ -11762,14 +11762,14 @@ ${content.join("\n")}
   }
 };
 
-// ../../node_modules/zod/v4/core/versions.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/core/versions.js
 var version = {
   major: 4,
   minor: 6,
   patch: 7
 };
 
-// ../../node_modules/zod/v4/core/schemas.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/core/schemas.js
 var $ZodType = /* @__PURE__ */ $constructor("$ZodType", (inst, def) => {
   var _a6;
   inst ?? (inst = {});
@@ -14211,7 +14211,7 @@ function handleRefineResult(result, payload, input2, inst) {
   }
 }
 
-// ../../node_modules/zod/v4/core/memoizer.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/core/memoizer.js
 var $ZodCyclicError = class extends Error {
   constructor() {
     super(`Cannot parse a reference cycle that closes through a transform`);
@@ -14488,7 +14488,7 @@ function isBackEdge(ctx, value) {
   return backEdges !== void 0 && isRef(value) && backEdges.has(value);
 }
 
-// ../../node_modules/zod/v4/locales/index.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/index.js
 var locales_exports = {};
 __export(locales_exports, {
   ar: () => ar_default,
@@ -14556,7 +14556,7 @@ __export(locales_exports, {
   zhTW: () => zh_TW_default
 });
 
-// ../../node_modules/zod/v4/locales/ar.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/ar.js
 var error = () => {
   const Sizable = {
     string: { unit: "\u062D\u0631\u0641", verb: "\u0623\u0646 \u064A\u062D\u0648\u064A" },
@@ -14668,7 +14668,7 @@ function ar_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/az.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/az.js
 var error2 = () => {
   const Sizable = {
     string: { unit: "simvol", verb: "olmal\u0131d\u0131r" },
@@ -14779,7 +14779,7 @@ function az_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/be.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/be.js
 function getBelarusianPlural(count, one, few, many) {
   const absCount = Math.abs(count);
   const lastDigit = absCount % 10;
@@ -14948,7 +14948,7 @@ function be_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/bg.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/bg.js
 var error4 = () => {
   const Sizable = {
     string: { unit: "\u0441\u0438\u043C\u0432\u043E\u043B\u0430", verb: "\u0434\u0430 \u0441\u044A\u0434\u044A\u0440\u0436\u0430" },
@@ -15074,7 +15074,7 @@ function bg_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/bn.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/bn.js
 var error5 = () => {
   const Sizable = {
     string: { unit: "\u0985\u0995\u09CD\u09B7\u09B0", verb: "\u09A5\u09BE\u0995\u09A4\u09C7 \u09B9\u09AC\u09C7" },
@@ -15188,7 +15188,7 @@ function bn_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/ca.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/ca.js
 var error6 = () => {
   const Sizable = {
     string: { unit: "car\xE0cters", verb: "contenir" },
@@ -15302,7 +15302,7 @@ function ca_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/ckb.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/ckb.js
 var error7 = () => {
   const Sizable = {
     string: { unit: "\u067E\u06CC\u062A", verb: "\u0628\u06CE\u062A" },
@@ -15435,7 +15435,7 @@ function ckb_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/cs.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/cs.js
 var error8 = () => {
   const Sizable = {
     string: { unit: "znak\u016F", verb: "m\xEDt" },
@@ -15552,7 +15552,7 @@ function cs_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/da.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/da.js
 var error9 = () => {
   const Sizable = {
     string: { unit: "tegn", verb: "havde" },
@@ -15673,7 +15673,7 @@ function da_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/de.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/de.js
 var error10 = () => {
   const Sizable = {
     string: { unit: "Zeichen", verb: "zu haben" },
@@ -15787,7 +15787,7 @@ function de_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/el.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/el.js
 var error11 = () => {
   const Sizable = {
     string: { unit: "\u03C7\u03B1\u03C1\u03B1\u03BA\u03C4\u03AE\u03C1\u03B5\u03C2", verb: "\u03BD\u03B1 \u03AD\u03C7\u03B5\u03B9" },
@@ -15900,7 +15900,7 @@ function el_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/en.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/en.js
 var error12 = () => {
   const Sizable = {
     string: { unit: "characters", verb: "to have" },
@@ -16025,7 +16025,7 @@ function en_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/eo.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/eo.js
 var error13 = () => {
   const Sizable = {
     string: { unit: "karaktrojn", verb: "havi" },
@@ -16140,7 +16140,7 @@ function eo_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/es.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/es.js
 var error14 = () => {
   const Sizable = {
     string: { unit: "caracteres", verb: "tener" },
@@ -16277,7 +16277,7 @@ function es_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/fa.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/fa.js
 var error15 = () => {
   const Sizable = {
     string: { unit: "\u06A9\u0627\u0631\u0627\u06A9\u062A\u0631", verb: "\u062F\u0627\u0634\u062A\u0647 \u0628\u0627\u0634\u062F" },
@@ -16397,7 +16397,7 @@ function fa_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/fi.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/fi.js
 var error16 = () => {
   const Sizable = {
     string: { unit: "merkki\xE4", subject: "merkkijonon" },
@@ -16515,7 +16515,7 @@ function fi_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/fr.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/fr.js
 var error17 = () => {
   const Sizable = {
     string: { unit: "caract\xE8res", verb: "avoir" },
@@ -16645,7 +16645,7 @@ function fr_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/fr-CA.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/fr-CA.js
 var error18 = () => {
   const Sizable = {
     string: { unit: "caract\xE8res", verb: "avoir" },
@@ -16758,7 +16758,7 @@ function fr_CA_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/gu.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/gu.js
 var error19 = () => {
   const Sizable = {
     string: { unit: "\u0A85\u0A95\u0ACD\u0AB7\u0AB0", verb: "\u0AB9\u0ACB\u0AB5\u0ABE \u0A9C\u0ACB\u0A88\u0A8F" },
@@ -16872,7 +16872,7 @@ function gu_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/he.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/he.js
 var error20 = () => {
   const TypeNames = {
     string: { label: "\u05DE\u05D7\u05E8\u05D5\u05D6\u05EA", gender: "f" },
@@ -17074,7 +17074,7 @@ function he_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/hi.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/hi.js
 var error21 = () => {
   const Sizable = {
     string: { unit: "\u0905\u0915\u094D\u0937\u0930", verb: "\u0930\u0916\u0928\u0947 \u0915\u0947 \u0932\u093F\u090F" },
@@ -17186,7 +17186,7 @@ function hi_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/hr.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/hr.js
 var error22 = () => {
   const Sizable = {
     string: { unit: "znakova", verb: "imati" },
@@ -17313,7 +17313,7 @@ function hr_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/hu.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/hu.js
 var error23 = () => {
   const Sizable = {
     string: { unit: "karakter", verb: "legyen" },
@@ -17427,7 +17427,7 @@ function hu_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/hy.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/hy.js
 function getArmenianPlural(count, one, many) {
   return Math.abs(count) === 1 ? one : many;
 }
@@ -17586,7 +17586,7 @@ function hy_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/id.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/id.js
 var error25 = () => {
   const Sizable = {
     string: { unit: "karakter", verb: "memiliki" },
@@ -17698,7 +17698,7 @@ function id_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/is.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/is.js
 var error26 = () => {
   const Sizable = {
     string: { unit: "stafi", verb: "a\xF0 hafa" },
@@ -17813,7 +17813,7 @@ function is_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/it.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/it.js
 var error27 = () => {
   const Sizable = {
     string: { unit: "caratteri", verb: "avere" },
@@ -17927,7 +17927,7 @@ function it_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/ja.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/ja.js
 var error28 = () => {
   const Sizable = {
     string: { unit: "\u6587\u5B57", verb: "\u3067\u3042\u308B" },
@@ -18040,7 +18040,7 @@ function ja_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/ka.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/ka.js
 var error29 = () => {
   const Sizable = {
     string: { unit: "\u10E1\u10D8\u10DB\u10D1\u10DD\u10DA\u10DD", verb: "\u10E3\u10DC\u10D3\u10D0 \u10E8\u10D4\u10D8\u10EA\u10D0\u10D5\u10D3\u10D4\u10E1" },
@@ -18158,7 +18158,7 @@ function ka_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/km.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/km.js
 var error30 = () => {
   const Sizable = {
     string: { unit: "\u178F\u17BD\u17A2\u1780\u17D2\u179F\u179A", verb: "\u1782\u17BD\u179A\u1798\u17B6\u1793" },
@@ -18274,12 +18274,12 @@ function km_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/kh.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/kh.js
 function kh_default() {
   return km_default();
 }
 
-// ../../node_modules/zod/v4/locales/kn.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/kn.js
 var error31 = () => {
   const Sizable = {
     string: { unit: "\u0C85\u0C95\u0CCD\u0CB7\u0CB0\u0C97\u0CB3\u0CC1", verb: "\u0CB9\u0CCA\u0C82\u0CA6\u0CB2\u0CC1" },
@@ -18395,7 +18395,7 @@ function kn_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/ko.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/ko.js
 var error32 = () => {
   const Sizable = {
     string: { unit: "\uBB38\uC790", verb: "to have" },
@@ -18512,7 +18512,7 @@ function ko_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/lt.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/lt.js
 var capitalizeFirstCharacter = (text3) => {
   return text3.charAt(0).toUpperCase() + text3.slice(1);
 };
@@ -18720,7 +18720,7 @@ function lt_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/mk.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/mk.js
 var error34 = () => {
   const Sizable = {
     string: { unit: "\u0437\u043D\u0430\u0446\u0438", verb: "\u0434\u0430 \u0438\u043C\u0430\u0430\u0442" },
@@ -18835,7 +18835,7 @@ function mk_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/ms.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/ms.js
 var error35 = () => {
   const Sizable = {
     string: { unit: "aksara", verb: "mempunyai" },
@@ -18948,7 +18948,7 @@ function ms_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/ne.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/ne.js
 var error36 = () => {
   const Sizable = {
     string: { unit: "\u0905\u0915\u094D\u0937\u0930", verb: "\u0939\u0941\u0928\u0941\u092A\u0930\u094D\u091B" },
@@ -19060,7 +19060,7 @@ function ne_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/nl.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/nl.js
 var error37 = () => {
   const Sizable = {
     string: { unit: "tekens", verb: "heeft" },
@@ -19176,7 +19176,7 @@ function nl_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/nn.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/nn.js
 var error38 = () => {
   const Sizable = {
     string: { unit: "teikn", verb: "\xE5 ha" },
@@ -19290,7 +19290,7 @@ function nn_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/no.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/no.js
 var error39 = () => {
   const Sizable = {
     string: { unit: "tegn", verb: "\xE5 ha" },
@@ -19404,7 +19404,7 @@ function no_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/ota.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/ota.js
 var error40 = () => {
   const Sizable = {
     string: { unit: "harf", verb: "olmal\u0131d\u0131r" },
@@ -19519,7 +19519,7 @@ function ota_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/ps.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/ps.js
 var error41 = () => {
   const Sizable = {
     string: { unit: "\u062A\u0648\u06A9\u064A", verb: "\u0648\u0644\u0631\u064A" },
@@ -19639,7 +19639,7 @@ function ps_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/pl.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/pl.js
 var error42 = () => {
   const Sizable = {
     string: { unit: "znak\xF3w", verb: "mie\u0107" },
@@ -19754,7 +19754,7 @@ function pl_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/pt.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/pt.js
 var error43 = () => {
   const Sizable = {
     string: { unit: "caracteres" },
@@ -19898,7 +19898,7 @@ function pt_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/pt-BR.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/pt-BR.js
 var error44 = () => {
   const Sizable = {
     string: { unit: "caracteres" },
@@ -20043,7 +20043,7 @@ function pt_BR_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/ro.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/ro.js
 var error45 = () => {
   const Sizable = {
     string: { unit: "caractere", verb: "s\u0103 aib\u0103" },
@@ -20166,7 +20166,7 @@ function ro_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/ru.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/ru.js
 function getRussianPlural(count, one, few, many) {
   const absCount = Math.abs(count);
   const lastDigit = absCount % 10;
@@ -20335,7 +20335,7 @@ function ru_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/sk.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/sk.js
 var error47 = () => {
   const Sizable = {
     string: { unit: "znakov", verb: "ma\u0165" },
@@ -20452,7 +20452,7 @@ function sk_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/sl.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/sl.js
 var error48 = () => {
   const Sizable = {
     string: { unit: "znakov", verb: "imeti" },
@@ -20567,7 +20567,7 @@ function sl_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/sv.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/sv.js
 var error49 = () => {
   const Sizable = {
     string: { unit: "tecken", verb: "att ha" },
@@ -20683,7 +20683,7 @@ function sv_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/ta.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/ta.js
 var error50 = () => {
   const Sizable = {
     string: { unit: "\u0B8E\u0BB4\u0BC1\u0BA4\u0BCD\u0BA4\u0BC1\u0B95\u0BCD\u0B95\u0BB3\u0BCD", verb: "\u0B95\u0BCA\u0BA3\u0BCD\u0B9F\u0BBF\u0BB0\u0BC1\u0B95\u0BCD\u0B95 \u0BB5\u0BC7\u0BA3\u0BCD\u0B9F\u0BC1\u0BAE\u0BCD" },
@@ -20799,7 +20799,7 @@ function ta_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/tg.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/tg.js
 var error51 = () => {
   const Sizable = {
     string: { unit: "\u0430\u043B\u043E\u043C\u0430\u0442", verb: "\u0434\u043E\u0448\u0442\u0430 \u0431\u043E\u0448\u0430\u0434" },
@@ -20916,7 +20916,7 @@ function tg_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/th.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/th.js
 var error52 = () => {
   const Sizable = {
     string: { unit: "\u0E15\u0E31\u0E27\u0E2D\u0E31\u0E01\u0E29\u0E23", verb: "\u0E04\u0E27\u0E23\u0E21\u0E35" },
@@ -21032,7 +21032,7 @@ function th_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/tk.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/tk.js
 var error53 = () => {
   const Sizable = {
     string: { unit: "simwol", verb: "bolmaly" },
@@ -21140,7 +21140,7 @@ function tk_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/tr.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/tr.js
 var error54 = () => {
   const Sizable = {
     string: { unit: "karakter", verb: "olmal\u0131" },
@@ -21251,7 +21251,7 @@ function tr_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/uk.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/uk.js
 var error55 = () => {
   const Sizable = {
     string: { unit: "\u0441\u0438\u043C\u0432\u043E\u043B\u0456\u0432", verb: "\u043C\u0430\u0442\u0438\u043C\u0435" },
@@ -21365,12 +21365,12 @@ function uk_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/ua.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/ua.js
 function ua_default() {
   return uk_default();
 }
 
-// ../../node_modules/zod/v4/locales/ur.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/ur.js
 var error56 = () => {
   const Sizable = {
     string: { unit: "\u062D\u0631\u0648\u0641", verb: "\u06C1\u0648\u0646\u0627" },
@@ -21486,7 +21486,7 @@ function ur_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/uz.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/uz.js
 var error57 = () => {
   const Sizable = {
     string: { unit: "belgi", verb: "bo\u2018lishi kerak" },
@@ -21600,7 +21600,7 @@ function uz_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/vi.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/vi.js
 var error58 = () => {
   const Sizable = {
     string: { unit: "k\xFD t\u1EF1", verb: "c\xF3" },
@@ -21714,7 +21714,7 @@ function vi_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/zh-CN.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/zh-CN.js
 var error59 = () => {
   const Sizable = {
     string: { unit: "\u5B57\u7B26", verb: "\u5305\u542B" },
@@ -21829,7 +21829,7 @@ function zh_CN_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/zh-TW.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/zh-TW.js
 var error60 = () => {
   const Sizable = {
     string: { unit: "\u5B57\u5143", verb: "\u64C1\u6709" },
@@ -21942,7 +21942,7 @@ function zh_TW_default() {
   };
 }
 
-// ../../node_modules/zod/v4/locales/yo.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/locales/yo.js
 var error61 = () => {
   const Sizable = {
     string: { unit: "\xE0mi", verb: "n\xED" },
@@ -22055,7 +22055,7 @@ function yo_default() {
   };
 }
 
-// ../../node_modules/zod/v4/core/registries.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/core/registries.js
 var _a2;
 var $output = /* @__PURE__ */ Symbol("ZodOutput");
 var $input = /* @__PURE__ */ Symbol("ZodInput");
@@ -22105,7 +22105,7 @@ function registry() {
 (_a2 = globalThis).__zod_globalRegistry ?? (_a2.__zod_globalRegistry = registry());
 var globalRegistry = globalThis.__zod_globalRegistry;
 
-// ../../node_modules/zod/v4/core/compile.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/core/compile.js
 var INVALID = /* @__PURE__ */ Symbol.for("zod.compile.invalid");
 var FALLBACK_FLAG = /* @__PURE__ */ Symbol.for("zod.compile.fallback");
 var ZodCompileAsyncError = class extends Error {
@@ -23715,7 +23715,7 @@ function generateTransformCheck(doc, ctx, schema, accessor) {
   return accessor;
 }
 
-// ../../node_modules/zod/v4/core/api.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/core/api.js
 function snapshotChecks(def) {
   if (def.checks)
     def.checks = [...def.checks];
@@ -24774,7 +24774,7 @@ function _stringFormat(Class3, format, fnOrRegex, _params = {}) {
   return inst;
 }
 
-// ../../node_modules/zod/v4/core/to-json-schema.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/core/to-json-schema.js
 function assignProps(target, ...sources) {
   for (const source of sources) {
     for (const key of Reflect.ownKeys(source)) {
@@ -25304,7 +25304,7 @@ var createStandardJSONSchemaMethod = (schema, io, processors = {}) => (params) =
   return finalize(ctx, schema);
 };
 
-// ../../node_modules/zod/v4/core/json-schema-processors.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/core/json-schema-processors.js
 var narrowMin = (agg, key, value) => {
   if (agg[key] === void 0 || value > agg[key])
     agg[key] = value;
@@ -25816,8 +25816,8 @@ function rewriteKeyNames(ctx) {
       bySchema.set(entry.schema, entry);
   }
   const rewrites = /* @__PURE__ */ new Map();
-  for (const record3 of pendingRecords.get(ctx) ?? []) {
-    const seen = ctx.seen.get(record3);
+  for (const record4 of pendingRecords.get(ctx) ?? []) {
+    const seen = ctx.seen.get(record4);
     const names = (seen?.def ?? seen?.schema)?.propertyNames;
     if (!names || names === true || rewrites.has(names))
       continue;
@@ -26052,7 +26052,7 @@ function toJSONSchema(input2, params) {
   return finalize(ctx, input2);
 }
 
-// ../../node_modules/zod/v4/core/json-schema-generator.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/core/json-schema-generator.js
 var JSONSchemaGenerator = class {
   /** @deprecated Access via ctx instead */
   get metadataRegistry() {
@@ -26130,10 +26130,10 @@ var JSONSchemaGenerator = class {
   }
 };
 
-// ../../node_modules/zod/v4/core/json-schema.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/core/json-schema.js
 var json_schema_exports = {};
 
-// ../../node_modules/zod/v4/classic/schemas.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/classic/schemas.js
 var schemas_exports2 = {};
 __export(schemas_exports2, {
   ZodAny: () => ZodAny,
@@ -26314,7 +26314,7 @@ __export(schemas_exports2, {
   xor: () => xor
 });
 
-// ../../node_modules/zod/v4/classic/checks.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/classic/checks.js
 var checks_exports2 = {};
 __export(checks_exports2, {
   endsWith: () => _endsWith,
@@ -26349,7 +26349,7 @@ __export(checks_exports2, {
   uppercase: () => _uppercase
 });
 
-// ../../node_modules/zod/v4/classic/errors.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/classic/errors.js
 var _installedErrorProtos = /* @__PURE__ */ new WeakSet([Object.prototype, Error.prototype]);
 function _lazyMethod(proto, key, make) {
   Object.defineProperty(proto, key, {
@@ -26395,7 +26395,7 @@ var ZodRealError = /* @__PURE__ */ $constructor("ZodError", initializer2, void 0
   Parent: Error
 });
 
-// ../../node_modules/zod/v4/classic/parse.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/classic/parse.js
 var parse2 = /* @__PURE__ */ _parse(ZodRealError);
 var parseAsync2 = /* @__PURE__ */ _parseAsync(ZodRealError);
 var safeParse2 = /* @__PURE__ */ _safeParse(ZodRealError);
@@ -26409,7 +26409,7 @@ var safeDecode2 = /* @__PURE__ */ _safeDecode(ZodRealError);
 var safeEncodeAsync2 = /* @__PURE__ */ _safeEncodeAsync(ZodRealError);
 var safeDecodeAsync2 = /* @__PURE__ */ _safeDecodeAsync(ZodRealError);
 
-// ../../node_modules/zod/v4/classic/schemas.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/classic/schemas.js
 function _ensureDefaultLocale() {
   if (!globalConfig.localeError)
     config(en_default());
@@ -27874,7 +27874,7 @@ function preprocess(fn, schema) {
   });
 }
 
-// ../../node_modules/zod/v4/classic/compat.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/classic/compat.js
 var ZodIssueCode = {
   invalid_type: "invalid_type",
   too_big: "too_big",
@@ -27900,7 +27900,7 @@ var ZodFirstPartyTypeKind;
 /* @__PURE__ */ (function(ZodFirstPartyTypeKind3) {
 })(ZodFirstPartyTypeKind || (ZodFirstPartyTypeKind = {}));
 
-// ../../node_modules/zod/v4/classic/iso.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/classic/iso.js
 var iso_exports = {};
 __export(iso_exports, {
   ZodISODate: () => ZodISODate,
@@ -27925,7 +27925,7 @@ function duration2(params) {
   return _isoDuration(ZodISODuration, params);
 }
 
-// ../../node_modules/zod/v4/classic/from-json-schema.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/classic/from-json-schema.js
 var z = {
   ...schemas_exports2,
   ...checks_exports2,
@@ -28658,7 +28658,7 @@ function fromJSONSchema(schema, params) {
   return convertSchema(normalized, ctx);
 }
 
-// ../../node_modules/zod/v4/core/visit.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/core/visit.js
 var RESOLVING = /* @__PURE__ */ Symbol("z.visit/resolving");
 function visit(schema, fnOrHandlers) {
   const fn = typeof fnOrHandlers === "function" ? fnOrHandlers : (node3, rewritten) => {
@@ -28813,7 +28813,7 @@ function visit(schema, fnOrHandlers) {
   return run(schema);
 }
 
-// ../../node_modules/zod/v4/classic/deep-partial.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/classic/deep-partial.js
 function deepPartial(schema) {
   return visit(schema, {
     object: (s) => s.partial(),
@@ -28825,7 +28825,7 @@ function deepPartial(schema) {
   });
 }
 
-// ../../node_modules/zod/v4/classic/in-out.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/classic/in-out.js
 function withChecks(side, checks) {
   if (!checks?.length)
     return side;
@@ -28855,7 +28855,7 @@ function output(schema) {
   });
 }
 
-// ../../node_modules/zod/v4/classic/coerce.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/zod/v4/classic/coerce.js
 var coerce_exports = {};
 __export(coerce_exports, {
   bigint: () => bigint3,
@@ -28880,16 +28880,16 @@ function date4(params) {
   return _coercedDate(ZodDate, params);
 }
 
-// ../../packages/kit-studio/dist/index.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-studio/dist/index.js
 var import_node_crypto4 = require("node:crypto");
 var import_node_path5 = require("node:path");
 var import_node_os6 = require("node:os");
 var import_node_fs3 = require("node:fs");
 
-// ../../packages/kit-node/dist/license/locale.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-node/dist/license/locale.js
 var import_node_child_process = require("node:child_process");
 
-// ../../packages/kit-node/dist/license/context.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-node/dist/license/context.js
 var env = (kit, name) => `${kit.config.envPrefix}_${name}`;
 async function storageStamp(storage) {
   try {
@@ -28961,7 +28961,7 @@ function createServiceContext(kit, storage, getOrigin, options) {
   return ctx;
 }
 
-// ../../packages/kit-node/dist/license/locale.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-node/dist/license/locale.js
 var ZH_LOCALE_RE = /^zh(?:[-_.]|$)/i;
 var EN_LOCALE_RE = /^en(?:[-_.]|$)/i;
 var DOMESTIC_TIME_ZONE = /^(Asia\/(Shanghai|Chongqing|Chungking|Harbin|Urumqi|Beijing)|PRC)$/i;
@@ -29070,7 +29070,7 @@ function clientLocale(kit, _uiLocaleHint) {
   return detectOsLocale(kit);
 }
 
-// ../../packages/kit-core/dist/new-version.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-core/dist/new-version.js
 var HOWS = /* @__PURE__ */ new Set(["harness", "command", "market", "reinstall"]);
 function parseNewVersion(raw) {
   const value = raw;
@@ -29081,11 +29081,66 @@ function parseNewVersion(raw) {
   return { version: value.version, how: value.how, ...typeof value.command === "string" && { command: value.command.slice(0, 200) } };
 }
 
-// ../../packages/kit-core/dist/host-policy.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-core/dist/host-policy.js
 var NO_PURCHASE_HOSTS = /* @__PURE__ */ new Set(["codex", "chatgpt"]);
 var purchaseAllowed = (host) => !NO_PURCHASE_HOSTS.has((host ?? "").trim().toLowerCase());
 
-// ../../packages/kit-core/dist/promo.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-core/dist/recommendation.js
+var record2 = (x2) => x2 !== null && typeof x2 === "object" && !Array.isArray(x2);
+var integer2 = (x2, lo, hi) => typeof x2 === "number" && Number.isInteger(x2) && x2 >= lo && x2 <= hi;
+var app = (x2) => typeof x2 === "string" && /^[a-z][a-z0-9-]{0,31}$/.test(x2);
+function parseTrace(raw) {
+  if (!record2(raw) || !app(raw.source) || !integer2(raw.revision, 1, 2147483647) || !integer2(raw.pool, 1, 20) || typeof raw.probability !== "number" || !(raw.probability > 0 && raw.probability <= 1))
+    return;
+  const arm = raw.arm;
+  if (arm !== "control" && arm !== "holdout" && arm !== "ranked" && arm !== "explore")
+    return;
+  return { source: raw.source, revision: raw.revision, pool: raw.pool, probability: raw.probability, arm };
+}
+function parseRanking(raw, sanitize2) {
+  if (!record2(raw) || !integer2(raw.revision, 1, 2147483647) || !Array.isArray(raw.items) || raw.items.length > 10 || !integer2(raw.control, 0, 100) || !integer2(raw.holdout, 0, 100 - raw.control) || !integer2(raw.explore, 0, 30) || typeof raw.experiment !== "string" || !/^[a-z0-9][a-z0-9_-]{0,63}$/.test(raw.experiment))
+    return;
+  const mode = raw.mode;
+  if (mode !== "hybrid" && mode !== "smart" && mode !== "manual" && mode !== "fixed")
+    return;
+  const items = [];
+  const targets = /* @__PURE__ */ new Set();
+  for (const row of raw.items) {
+    if (!record2(row))
+      continue;
+    const [item] = sanitize2([row]);
+    if (!item || !item.id.startsWith("rr-") || !integer2(item.priority, 1, 100) || !item.placements?.length || targets.has(item.app))
+      continue;
+    targets.add(item.app);
+    const related = Array.isArray(row.related) ? row.related.filter(app).slice(0, 100) : [];
+    const bonus = {};
+    if (record2(row.bonus))
+      for (const [k, v] of Object.entries(row.bonus)) {
+        if (/^[a-z][a-z0-9_]{0,31}$/.test(k) && integer2(v, -30, 30))
+          bonus[k] = v;
+      }
+    items.push({ ...item, related, bonus });
+  }
+  if (items.length)
+    return {
+      mode,
+      revision: raw.revision,
+      experiment: raw.experiment,
+      control: raw.control,
+      holdout: raw.holdout,
+      explore: raw.explore,
+      items
+    };
+}
+function rankedScore(item, mode, slot, recent, now, shows) {
+  const weight = item.priority ?? 0;
+  if (mode === "fixed" || mode === "manual")
+    return weight;
+  const peers = item.related.filter((key) => recent[key] > 0 && recent[key] <= now && now - recent[key] < 30 * 864e5).length;
+  return weight * (mode === "smart" ? 0.35 : 1) + Math.min(24, peers * 8) + (item.bonus[slot] ?? 0) - Math.min(30, shows * 12);
+}
+
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-core/dist/promo.js
 var PROMO_FLOORS = {
   popupIntervalDays: 1,
   inlineIntervalDays: 0.5,
@@ -29120,49 +29175,51 @@ function readPromoState(raw) {
   const state = emptyPromoState();
   if (!raw || typeof raw !== "object")
     return state;
-  const record3 = raw;
-  if (record3.disabled === true)
+  const record4 = raw;
+  if (record4.disabled === true)
     state.disabled = true;
-  if (finite(record3.firstSeen) && record3.firstSeen > 0)
-    state.firstSeen = record3.firstSeen;
-  if (record3.apps && typeof record3.apps === "object") {
-    for (const [app, on] of Object.entries(record3.apps)) {
-      if (APP.test(app) && on === true)
-        (state.apps ??= {})[app] = true;
+  if (finite(record4.firstSeen) && record4.firstSeen > 0)
+    state.firstSeen = record4.firstSeen;
+  if (record4.apps && typeof record4.apps === "object") {
+    for (const [app2, on] of Object.entries(record4.apps)) {
+      if (APP.test(app2) && on === true)
+        (state.apps ??= {})[app2] = true;
     }
   }
-  if (record3.used && typeof record3.used === "object") {
-    for (const [app, at] of Object.entries(record3.used)) {
-      if (APP.test(app) && finite(at) && at > 0)
-        (state.used ??= {})[app] = at;
+  if (record4.used && typeof record4.used === "object") {
+    for (const [app2, at] of Object.entries(record4.used)) {
+      if (APP.test(app2) && finite(at) && at > 0)
+        (state.used ??= {})[app2] = at;
     }
   }
-  if (record3.referrals && typeof record3.referrals === "object") {
-    for (const [app, value] of Object.entries(record3.referrals)) {
+  if (record4.referrals && typeof record4.referrals === "object") {
+    for (const [app2, value] of Object.entries(record4.referrals)) {
       const r = value;
-      if (!APP.test(app) || !r || typeof r !== "object" || typeof r.campaign !== "string" || !ID.test(r.campaign) || !finite(r.at))
+      if (!APP.test(app2) || !r || typeof r !== "object" || typeof r.campaign !== "string" || !ID.test(r.campaign) || !finite(r.at))
         continue;
-      (state.referrals ??= {})[app] = {
+      (state.referrals ??= {})[app2] = {
         campaign: r.campaign,
         at: r.at,
+        ...parseTrace(r.decision) && { decision: parseTrace(r.decision) },
+        ...typeof r.placement === "string" && PLACEMENT.test(r.placement) && { placement: r.placement },
         ...finite(r.version) && { version: r.version },
         ...typeof r.variant === "string" && TOKEN.test(r.variant) && { variant: r.variant },
         ...typeof r.from === "string" && APP.test(r.from) && { from: r.from }
       };
     }
   }
-  if (Array.isArray(record3.recent)) {
-    const recent = record3.recent.filter(finite).slice(-RECENT_KEEP);
+  if (Array.isArray(record4.recent)) {
+    const recent = record4.recent.filter(finite).slice(-RECENT_KEEP);
     if (recent.length)
       state.recent = recent;
   }
-  const last = record3.lastShown;
+  const last = record4.lastShown;
   for (const form of ["popup", "inline"]) {
     const at = last?.[form];
     if (finite(at))
       state.lastShown[form] = at;
   }
-  const items = record3.items;
+  const items = record4.items;
   if (items && typeof items === "object") {
     for (const [id, value] of Object.entries(items)) {
       if (!ID.test(id) || !value || typeof value !== "object")
@@ -29376,10 +29433,12 @@ function parsePromoManifest(raw) {
     return void 0;
   const ttl = finite(m.ttlSeconds) ? Math.min(MAX_TTL, Math.max(MIN_TTL, Math.floor(m.ttlSeconds))) : 3600;
   const enabled = m.enabled !== false;
+  const ranking = enabled && parseRanking(m.ranking, sanitizePromoItems);
   return {
     revision: typeof m.revision === "string" && m.revision.length <= 64 ? m.revision : "",
     ttlSeconds: ttl,
     enabled,
+    ...ranking && { ranking },
     rules: mergePromoRules(m.policy),
     items: enabled ? sanitizePromoItems(m.campaigns) : []
   };
@@ -29423,7 +29482,7 @@ function promoViewWaitMs(rules, seenMs) {
   return Math.max(0, Math.ceil(delayMs - Math.max(0, seenMs)));
 }
 function excludedInstallation(item, pick3) {
-  return item.audience?.excludeInstalled?.some((app) => pick3.state.used?.[app] !== void 0 || pick3.isInstalled(app)) ?? false;
+  return item.audience?.excludeInstalled?.some((app2) => pick3.state.used?.[app2] !== void 0 || pick3.isInstalled(app2)) ?? false;
 }
 function eligible(item, pick3) {
   const { rules, state, now } = pick3;
@@ -29498,8 +29557,38 @@ function pickPromoDecision(pick3) {
   const welcome = pick3.placement === PROMO_WELCOME_PLACEMENT;
   if (welcome ? shownToday(pick3) : paced(pick3))
     return {};
+  const rank = pick3.ranking;
+  const slot = promoPlacementNames(pick3.placement).at(-1);
+  let control;
+  if (slot && rank && rank.items.some((i2) => i2.placements?.includes(slot))) {
+    const planned = rank.items.filter((i2) => i2.placements?.includes(slot)).sort((a, b) => (b.priority ?? 0) - (a.priority ?? 0));
+    const pool = (rank.mode === "fixed" ? planned.slice(0, 1) : planned).filter((i2) => eligible(i2, pick3));
+    if (!pool.length)
+      return {};
+    const bucket = pick3.installId ? promoHash(pick3.installId + ":" + rank.experiment + ":strategy") % 100 : 100;
+    const trace = { source: pick3.self, revision: rank.revision, arm: "ranked", probability: 1, pool: pool.length };
+    if (bucket < rank.holdout) {
+      return { held: { ...pool[0], placement: pick3.placement, decision: { ...trace, arm: "holdout" } } };
+    }
+    if (bucket < rank.holdout + rank.control) {
+      control = { ...trace, arm: "control" };
+    } else {
+      const score = (i2) => rankedScore(i2, rank.mode, slot, pick3.recentApps ?? {}, pick3.now, state.items[i2.id]?.shows ?? 0);
+      pool.sort((a, b) => score(b) - score(a));
+      const random = pick3.random ?? Math.random;
+      const epsilon = pool.length > 1 && (rank.mode === "smart" || rank.mode === "hybrid") ? rank.explore / 100 : 0;
+      const exploring = epsilon > 0 && random() < epsilon;
+      const selected = exploring ? Math.floor(random() * pool.length) : 0;
+      trace.arm = exploring ? "explore" : "ranked";
+      trace.probability = epsilon / pool.length + (selected === 0 ? 1 - epsilon : 0);
+      return { item: { ...pool[selected], placement: pick3.placement, decision: trace } };
+    }
+  }
   const candidates = pick3.items.map((item, index) => ({ item, index })).filter(({ item }) => eligible(item, pick3)).sort((a, b) => (b.item.priority ?? 0) - (a.item.priority ?? 0) || (state.items[a.item.id]?.shows ?? 0) - (state.items[b.item.id]?.shows ?? 0) || (Date.parse(a.item.startsAt ?? "") || 0) - (Date.parse(b.item.startsAt ?? "") || 0) || a.index - b.index);
-  const chosen = candidates[0]?.item;
+  const base = candidates[0]?.item;
+  if (!base && control && rank)
+    return { held: { ...rank.items[0], decision: control, placement: pick3.placement } };
+  const chosen = control && base ? { ...base, decision: control } : base;
   if (!chosen)
     return {};
   if (chosen.experiment && pick3.installId) {
@@ -29515,9 +29604,16 @@ function pickPromoTools(pick3) {
   if (state.disabled)
     return [];
   const apps = /* @__PURE__ */ new Set();
-  return pick3.items.filter((item) => item.placements?.includes(PROMO_TOOLS_PLACEMENT) && item.app !== pick3.self && !pick3.isInstalled(item.app) && !state.apps?.[item.app] && !excludedInstallation(item, pick3) && !(item.startsAt && Date.parse(item.startsAt) > now) && !(item.endsAt && Date.parse(item.endsAt) <= now)).sort((a, b) => Number(b.app === "zhiyuanv") - Number(a.app === "zhiyuanv") || (b.priority ?? 0) - (a.priority ?? 0)).filter((item) => !apps.has(item.app) && apps.add(item.app)).slice(0, 5).map((item) => withVariant(item, void 0, PROMO_TOOLS_PLACEMENT));
+  const rank = pick3.ranking;
+  const tools = rank?.items.filter((i2) => i2.placements?.includes(PROMO_TOOLS_PLACEMENT)) ?? [];
+  let entries = pick3.items;
+  if (rank && tools.length) {
+    const list2 = tools.map((i2) => ({ ...i2, priority: rankedScore(i2, rank.mode, PROMO_TOOLS_PLACEMENT, pick3.recentApps ?? {}, pick3.now, 0) })).sort((a, b) => b.priority - a.priority);
+    entries = [...pick3.items.filter((i2) => i2.app === "zhiyuanv"), ...rank.mode === "fixed" ? list2.slice(0, 1) : list2];
+  }
+  return entries.filter((item) => item.placements?.includes(PROMO_TOOLS_PLACEMENT) && item.app !== pick3.self && !pick3.isInstalled(item.app) && !state.apps?.[item.app] && !excludedInstallation(item, pick3) && !(item.startsAt && Date.parse(item.startsAt) > now) && !(item.endsAt && Date.parse(item.endsAt) <= now)).sort((a, b) => Number(b.app === "zhiyuanv") - Number(a.app === "zhiyuanv") || (b.priority ?? 0) - (a.priority ?? 0)).filter((item) => !apps.has(item.app) && apps.add(item.app)).slice(0, 5).map((item) => withVariant(item, void 0, PROMO_TOOLS_PLACEMENT));
 }
-function applyPromoEvent(state, id, event2, form, now, app) {
+function applyPromoEvent(state, id, event2, form, now, app2) {
   const seen = state.items[id] ?? { shows: 0 };
   switch (event2) {
     case "shown": {
@@ -29538,7 +29634,7 @@ function applyPromoEvent(state, id, event2, form, now, app) {
     case "opted_out":
       return {
         ...state,
-        ...app && APP.test(app) && { apps: { ...state.apps, [app]: true } },
+        ...app2 && APP.test(app2) && { apps: { ...state.apps, [app2]: true } },
         items: { ...state.items, [id]: closed(seen, now) }
       };
     default:
@@ -29548,16 +29644,16 @@ function applyPromoEvent(state, id, event2, form, now, app) {
 function closed(seen, now) {
   return { ...seen, dismissed: true, dismissedAt: now, dismissals: (seen.dismissals ?? (seen.dismissed ? 1 : 0)) + 1 };
 }
-function notePromoReferral(state, app, referral) {
-  if (!APP.test(app) || !ID.test(referral.campaign) || state.used?.[app] !== void 0)
+function notePromoReferral(state, app2, referral) {
+  if (!APP.test(app2) || !ID.test(referral.campaign) || state.used?.[app2] !== void 0)
     return state;
-  return { ...state, referrals: { ...state.referrals, [app]: referral } };
+  return { ...state, referrals: { ...state.referrals, [app2]: referral } };
 }
-function notePromoUse(state, app, now) {
-  if (!APP.test(app) || state.used?.[app] !== void 0)
+function notePromoUse(state, app2, now) {
+  if (!APP.test(app2) || state.used?.[app2] !== void 0)
     return { state };
-  const { [app]: referral, ...rest } = state.referrals ?? {};
-  const next = { ...state, used: { ...state.used, [app]: now } };
+  const { [app2]: referral, ...rest } = state.referrals ?? {};
+  const next = { ...state, used: { ...state.used, [app2]: now } };
   if (referral) {
     if (Object.keys(rest).length)
       next.referrals = rest;
@@ -29568,7 +29664,7 @@ function notePromoUse(state, app, now) {
   return { state: next, ...fresh && { referral } };
 }
 
-// ../../packages/kit-core/dist/products.generated.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-core/dist/products.generated.js
 var GENERATED_PRODUCTS = [
   { id: "actioninbox", name: "ActionInbox", homeDir: ".actioninbox" },
   { id: "aigccheck", name: "AigcCheck", homeDir: ".aigccheck" },
@@ -29635,13 +29731,13 @@ var GENERATED_PRODUCTS = [
   { id: "wiredag", name: "WireDag", homeDir: ".wiredag" }
 ];
 
-// ../../packages/kit-core/dist/products.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-core/dist/products.js
 var YUNFAN_PRODUCTS = GENERATED_PRODUCTS;
 function installedDirs(products = YUNFAN_PRODUCTS) {
   return Object.fromEntries(products.map((product) => [product.id, product.homeDir]));
 }
 
-// ../../packages/kit-core/dist/feedback.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-core/dist/feedback.js
 var VSCODE_EXTENSIONS = {
   claimdiff: ["claimdiff", "claimdiff-vscode"],
   planvas: ["planvas", "planvas"],
@@ -29658,7 +29754,7 @@ function productStoreReviewUrl(productIdOrSlug, host) {
   return `https://marketplace.visualstudio.com/items?itemName=${encodeURIComponent(`${publisher}.${extName}`)}&ssr=false#review-details`;
 }
 
-// ../../packages/kit-core/dist/pii.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-core/dist/pii.js
 var GAP = "\\s?(?:\u53F7\u7801|\u53F7|No\\.?|Number)?\\s*[:(\\[]?\\s*";
 var label = (words, value) => new RegExp(`(?<=(?:${words})${GAP})${value}`, "gi");
 var SEP = "[-\\s./\xB7_]{0,2}";
@@ -29687,7 +29783,7 @@ var RULES = [
   ["\u4F4F\u5740", /(?<![A-Za-z])P\.? ?O\.? Box \d{1,6}/gi]
 ];
 
-// ../../packages/kit-core/dist/ai-label.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-core/dist/ai-label.js
 var TOOL = "(?:AIGC|AI|\u4EBA\u5DE5\u667A\u80FD|\u5927\u8BED\u8A00\u6A21\u578B|\u5927\u6A21\u578B|\u751F\u6210\u5F0F|\u667A\u80FD\u52A9\u624B|DeepSeek|Chat ?GPT|GPT|\u8C46\u5305|Kimi|\u901A\u4E49\u5343\u95EE|\u901A\u4E49|\u5343\u95EE|Qwen|\u6587\u5FC3\u4E00\u8A00|\u6587\u5C0F\u8A00|\u5143\u5B9D|\u6DF7\u5143|\u667A\u8C31\u6E05\u8A00|ChatGLM|Claude|Gemini|Copilot|\u8BAF\u98DE\u661F\u706B|\u661F\u706B|\u5373\u68A6|\u53EF\u7075|Midjourney|Stable ?Diffusion|Grok|MiniMax|\u6D77\u87BA)";
 var MAKE = "(?:\u751F\u6210|\u5408\u6210|\u8F85\u52A9|\u534F\u52A9|\u521B\u4F5C|\u64B0\u5199|\u5199\u4F5C|\u5236\u4F5C|\u7ED8\u5236|\u6DA6\u8272|\u6539\u5199|\u7FFB\u8BD1|\u6821\u5BF9)";
 var THING = "(?:\u6587|\u8BBA\u6587|\u6587\u7AE0|\u5185\u5BB9|\u7BC7|\u56FE|\u6BB5|\u62A5\u544A|\u7A3F\u4EF6|\u7A3F|\u4F5C\u54C1|\u89C6\u9891|\u97F3\u9891|\u56FE\u7247|\u56FE\u50CF|\u63D2\u56FE|\u914D\u56FE|\u5C01\u9762|\u6587\u5B57|\u6587\u6848|\u6458\u8981|\u8BD1\u6587)";
@@ -29711,11 +29807,11 @@ var LABELS = [
 ].map((source) => new RegExp(source, "giu"));
 var NAMES_AI = new RegExp(TOOL, "iu");
 
-// ../../packages/kit-core/dist/paper.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-core/dist/paper.js
 var CAPTION = new RegExp("^\\s*(?:\u7EED?[\u56FE\u8868]|\u9644[\u56FE\u8868]|Fig(?:ure|\\.)?|Table|Tab\\.?)\\s*[A-Za-z]?\\d+(?:\\s*[-\u2014\u2013.\uFF0E]\\s*\\d+)*(?=[\\s\\u3000:\uFF1A.\u3001\uFF08(]|\\p{Script=Han}|$)", "iu");
 var CITATIONS = new RegExp(`${/\[\d[\d\s,，、–—~-]*\]|［\d[\d\s,，、–—~-]*］|〔\d[\d\s,，、–—~-]*〕/.source}`, "gu");
 
-// ../../packages/kit-core/dist/index.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-core/dist/index.js
 var YUNFAN_BILLING_ORIGIN = "https://zhiyuanv.com";
 function isLoopbackOrigin(origin) {
   return /^http:\/\/(?:127\.0\.0\.1|localhost|\[::1\])(?::\d{1,5})?$/.test(origin);
@@ -29748,7 +29844,7 @@ function hasAccess(state, now = Date.now()) {
   return state.pro || (state.trialUntil ?? 0) > now || state.freeQuota?.activeAllowed === true;
 }
 
-// ../../packages/kit-node/dist/free-uses.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-node/dist/free-uses.js
 var import_node_crypto = require("node:crypto");
 var import_promises = require("node:fs/promises");
 var import_node_os = require("node:os");
@@ -29861,7 +29957,7 @@ function createFreeUses({ envPrefix, homeDir, total: configured = FREE_USES, now
   };
 }
 
-// ../../packages/kit-node/dist/license/api.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-node/dist/license/api.js
 var import_node_http = require("node:http");
 var import_node_https = require("node:https");
 var import_node_fs = require("node:fs");
@@ -30077,10 +30173,10 @@ function telemetryRequest(origin, payload) {
   });
 }
 
-// ../../packages/kit-node/dist/license/telemetry.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-node/dist/license/telemetry.js
 var import_node_os5 = require("node:os");
 
-// ../../packages/kit-node/dist/license/storage.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-node/dist/license/storage.js
 var import_promises2 = require("node:fs/promises");
 var import_node_crypto2 = require("node:crypto");
 var import_node_os3 = require("node:os");
@@ -30304,13 +30400,13 @@ async function localTrial(kit) {
   return { deadline: trialDeadline(kit.config, started), startedNow };
 }
 
-// ../../packages/kit-node/dist/promo.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-node/dist/promo.js
 var import_node_crypto3 = require("node:crypto");
 var import_node_fs2 = require("node:fs");
 var import_node_os4 = require("node:os");
 var import_node_path4 = require("node:path");
 
-// ../../packages/kit-node/dist/mcp-guide.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-node/dist/mcp-guide.js
 var isRecord = (v) => typeof v === "object" && v !== null && !Array.isArray(v);
 function leaves(value, out) {
   if (typeof value === "string") {
@@ -30378,7 +30474,7 @@ function guideToolResults(server) {
   s.registerTool = (name, config4, handler) => register.call(server, name, config4, config4?.outputSchema ? handler : async (...args2) => withGuide(await handler(...args2)));
 }
 
-// ../../packages/kit-node/dist/license/mcp-host.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-node/dist/license/mcp-host.js
 var noted;
 var awaitingClient = false;
 function hostFromMcpClientName(name) {
@@ -30463,7 +30559,7 @@ function bindMcpClient(server) {
   };
 }
 
-// ../../packages/kit-node/dist/promo.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-node/dist/promo.js
 var INSTALLED_DIRS = installedDirs();
 var FETCH_TIMEOUT_MS = 2500;
 var MAX_STALE_MS = 7 * DAY_MS;
@@ -30547,6 +30643,11 @@ function createPromoKit(config4) {
   const installedDirs2 = { ...INSTALLED_DIRS, ...config4.installedDirs };
   let shownThisSession = 0;
   const picked = /* @__PURE__ */ new Map();
+  function remember(item, form) {
+    const known = { item, form };
+    picked.set(form + ":" + item.id, known);
+    picked.set(item.id, known);
+  }
   const failedUntil = /* @__PURE__ */ new Map();
   let origin;
   let host;
@@ -30570,6 +30671,41 @@ function createPromoKit(config4) {
     } catch {
     }
   };
+  const prefFile = () => (0, import_node_path4.join)(dir(), "promo-preference.json");
+  const preference = (value) => {
+    if (value)
+      writeJson(prefFile(), value);
+    const v = readJson2(prefFile());
+    return v === "standard" || v === "off" ? v : "personal";
+  };
+  const activityFile = () => (0, import_node_path4.join)(dir(), "promo-activity.json");
+  const activity = () => {
+    const saved = readJson2(activityFile());
+    const recent = /* @__PURE__ */ Object.create(null);
+    const paid = /* @__PURE__ */ new Set();
+    if (saved && typeof saved === "object")
+      for (const [app2, entry] of Object.entries(saved)) {
+        if (!/^[a-z][a-z0-9-]{0,31}$/.test(app2) || !Number.isFinite(entry?.at))
+          continue;
+        recent[app2] = entry.at;
+        if (entry.pro === true)
+          paid.add(app2);
+      }
+    return { recent, paid };
+  };
+  let lastTier;
+  function noteActivity(tier2) {
+    if (lastTier === tier2 || preference() !== "personal" || feedOff())
+      return;
+    const { recent, paid } = activity();
+    const data = /* @__PURE__ */ Object.create(null);
+    for (const [id, at] of Object.entries(recent))
+      if (paid.has(id) || Date.now() - at < 30 * DAY_MS)
+        data[id] = { at, pro: paid.has(id) };
+    data[config4.app] = { at: Date.now(), pro: tier2 === "pro" };
+    writeJson(activityFile(), data);
+    lastTier = tier2;
+  }
   const writeState = (state) => writeJson(stateFile(), state);
   const readState = () => {
     let state = readPromoState(readJson2(stateFile()));
@@ -30585,7 +30721,7 @@ function createPromoKit(config4) {
       changed = true;
       const r = noted2.referral;
       if (r) {
-        report({ id: r.campaign, app: config4.app, title: "", body: "", url: "", ...r.version !== void 0 && { version: r.version }, ...r.variant && { variant: r.variant } }, "installed");
+        report({ id: r.campaign, ...r.decision && { decision: r.decision }, ...r.placement && { placement: r.placement }, app: config4.app, title: "", body: "", url: "", ...r.version !== void 0 && { version: r.version }, ...r.variant && { variant: r.variant } }, "installed");
       }
     }
     if (changed)
@@ -30595,10 +30731,10 @@ function createPromoKit(config4) {
   const welcomeFile = () => (0, import_node_path4.join)(dir(), "promo-welcome.json");
   const readWelcome = () => {
     const saved = readJson2(welcomeFile());
-    const record3 = (value, ok) => Object.fromEntries(Object.entries(value && typeof value === "object" ? value : {}).filter(([, v]) => ok(v)));
+    const record4 = (value, ok) => Object.fromEntries(Object.entries(value && typeof value === "object" ? value : {}).filter(([, v]) => ok(v)));
     return {
-      apps: record3(saved?.apps, (v) => v === "due" || v === "done"),
-      shown: record3(saved?.shown, (v) => typeof v === "number")
+      apps: record4(saved?.apps, (v) => v === "due" || v === "done"),
+      shown: record4(saved?.shown, (v) => typeof v === "number")
     };
   };
   const welcomeDue = (request2, state, saved) => {
@@ -30612,8 +30748,8 @@ function createPromoKit(config4) {
     writeJson(welcomeFile(), saved);
     return true;
   };
-  const isInstalled = (app) => {
-    const folder = installedDirs2[app];
+  const isInstalled = (app2) => {
+    const folder = installedDirs2[app2];
     return !!folder && !env2("HOME") && !process.env.YUNFAN_HOME && (0, import_node_fs2.existsSync)((0, import_node_path4.join)((0, import_node_os4.homedir)(), folder));
   };
   const install2 = () => {
@@ -30671,6 +30807,7 @@ function createPromoKit(config4) {
   const feedOff = (from = host) => runsInClaude(from) || doNotTrack() || env2("DISABLE_TELEMETRY") === "1" || env2("DISABLE_PROMO_FEED") === "1";
   function query(request2) {
     const q = new URLSearchParams({ app: config4.app, locale: request2.locale, tier: request2.tier });
+    q.set("rank", preference() === "personal" ? "1" : "0");
     if (request2.host)
       q.set("host", request2.host);
     const os = osName();
@@ -30695,7 +30832,7 @@ function createPromoKit(config4) {
     const paywall = request2.placement === PROMO_PAYWALL_PLACEMENT;
     const revalidate = paywall || request2.tier === "pro" && request2.placement === PROMO_TOOLS_PLACEMENT;
     if (!revalidate && valid && age < valid.ttlSeconds * 1e3)
-      return valid;
+      return feedOff(request2.host) ? { ...valid, ranking: void 0 } : valid;
     const offline = !origin_ || feedOff(request2.host) || (failedUntil.get(key) ?? 0) > now;
     if (!offline) {
       try {
@@ -30722,7 +30859,9 @@ function createPromoKit(config4) {
       }
       failedUntil.set(key, now + RETRY_AFTER_FAILURE_MS);
     }
-    return !paywall && valid && age < MAX_STALE_MS ? valid : void 0;
+    if (paywall || !valid || age >= MAX_STALE_MS)
+      return void 0;
+    return feedOff(request2.host) || age >= valid.ttlSeconds * 1e3 ? { ...valid, ranking: void 0 } : valid;
   }
   function loadQueue() {
     if (!queue) {
@@ -30782,6 +30921,7 @@ function createPromoKit(config4) {
     const events = loadQueue();
     events.push({
       campaign: item.id,
+      ...item.decision && { decision: item.decision },
       ...item.version !== void 0 && { version: item.version },
       ...item.variant && { variant: item.variant },
       event: event2,
@@ -30834,10 +30974,12 @@ function createPromoKit(config4) {
     origin = request2.origin ?? origin;
     host = request2.host;
     tier = request2.tier;
+    noteActivity(tier);
     if (loadQueue().length)
       scheduleReport();
   };
   return {
+    preference,
     opened(request2) {
       try {
         if (!request2.origin || feedOff(request2.host) || process.env.YUNFAN_DISABLE_PROMO_EVENTS === "1")
@@ -30867,9 +31009,23 @@ function createPromoKit(config4) {
         if (state.disabled)
           return [];
         const live = await current({ ...request2, completed: 0, placement: PROMO_TOOLS_PLACEMENT });
+        const pref = preference();
+        const { recent, paid } = activity();
+        const options = {
+          state,
+          self: config4.app,
+          now: Date.now(),
+          recentApps: recent,
+          ranking: pref === "personal" ? live?.ranking : void 0,
+          isInstalled: (app2) => isInstalled(app2) || paid.has(app2) || !!config4.ownsProduct?.(app2)
+        };
+        const menu = (items2) => pickPromoTools({
+          ...options,
+          items: pref === "off" ? items2.filter((i2) => i2.app === "zhiyuanv") : items2
+        });
         if (config4.standaloneMenu) {
           const items2 = live?.items ?? offlineDirectory(request2.locale);
-          const selected = pickPromoTools({ items: items2, state, self: config4.app, isInstalled, now: Date.now() }).map(withoutPicture);
+          const selected = menu(items2).map(withoutPicture);
           picked.clear();
           if (live && !eventsOff())
             for (const item of selected)
@@ -30877,10 +31033,10 @@ function createPromoKit(config4) {
           return selected;
         }
         if (!live)
-          return void 0;
-        const items = await Promise.all(pickPromoTools({ items: live.items, state, self: config4.app, isInstalled, now: Date.now() }).map((item) => inlineImage(iconOnly(item))));
+          return pref === "off" ? [] : void 0;
+        const items = await Promise.all(menu(live.items).map((item) => inlineImage(iconOnly(item))));
         for (const item of items)
-          picked.set(item.id, { item, form: request2.form });
+          remember(item, request2.form);
         return items;
       } catch {
         return void 0;
@@ -30891,7 +31047,8 @@ function createPromoKit(config4) {
         request2 = withHost(request2);
         met(request2);
         const state = readState();
-        if (state.disabled)
+        const pref = preference();
+        if (state.disabled || pref === "off")
           return void 0;
         const welcome = request2.placement === PROMO_WELCOME_PLACEMENT ? readWelcome() : void 0;
         if (welcome && !welcomeDue(request2, state, welcome))
@@ -30907,10 +31064,13 @@ function createPromoKit(config4) {
         const preview = paywall ? void 0 : previewItem(items);
         if (preview) {
           const item2 = await inlineImage(iconOnly({ ...preview, placement: request2.placement }));
-          picked.set(item2.id, { item: item2, form: request2.form });
+          remember(item2, request2.form);
           return item2;
         }
+        const { recent, paid } = activity();
         const decision = pickPromoDecision({
+          ranking: pref === "personal" ? live?.ranking : void 0,
+          recentApps: recent,
           items,
           // Debugging shows a recommendation every time it is asked for, and still honours what the person closed or
           // turned off.
@@ -30924,7 +31084,7 @@ function createPromoKit(config4) {
           shownThisSession,
           self: config4.app,
           selfFirstSeen: debug ? 0 : state.used?.[config4.app],
-          isInstalled: debug ? () => false : isInstalled,
+          isInstalled: debug ? () => false : (app2) => paid.has(app2) || isInstalled(app2) || !!config4.ownsProduct?.(app2),
           ...welcome && { welcomed: welcome.shown },
           installId: install2(),
           now: Date.now()
@@ -30933,17 +31093,17 @@ function createPromoKit(config4) {
           report(decision.held, "held", request2.form);
           return void 0;
         }
-        if (!decision.item)
+        if (!decision.item || pref !== preference())
           return void 0;
         const item = await inlineImage(iconOnly(decision.item));
-        picked.set(item.id, { item, form: request2.form });
+        remember(item, request2.form);
         return item;
       } catch {
         return void 0;
       }
     },
     event(id, event2, form) {
-      const known = picked.get(id);
+      const known = picked.get(form + ":" + id) ?? picked.get(id);
       if (config4.standaloneMenu && (!known || eventsOff() || event2 !== "shown" && event2 !== "clicked"))
         return;
       if (event2 === "shown" && known?.item.placement === PROMO_TOOLS_PLACEMENT) {
@@ -30960,6 +31120,8 @@ function createPromoKit(config4) {
           campaign: item.id,
           at: now,
           from: config4.app,
+          ...item.decision && { decision: item.decision },
+          ...item.placement && (item.decision || item.id.startsWith("rr-")) && { placement: item.placement },
           ...item.version !== void 0 && { version: item.version },
           ...item.variant && { variant: item.variant }
         });
@@ -30985,7 +31147,7 @@ function createPromoKit(config4) {
   };
 }
 
-// ../../packages/kit-node/dist/license/pieces.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-node/dist/license/pieces.js
 function readPieces(raw) {
   if (!Array.isArray(raw))
     return [];
@@ -31024,7 +31186,7 @@ function pieceRequest(ctx) {
   return { item: piece };
 }
 
-// ../../packages/kit-node/dist/license/waiting.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-node/dist/license/waiting.js
 var WAIT_FAST_MS = 2500;
 var WAIT_SLOW_MS = 3e4;
 var WAIT_FAST_FOR_MS = 30 * 6e4;
@@ -31048,12 +31210,12 @@ async function waitFor(ctx, origin, token, email4) {
   ctx.waiting = ctx.waiting.slice(-MAX_WAITING);
   scheduleWait(ctx, ctx.waitPollMs);
   await writeSession(ctx, async () => {
-    let record3 = {};
+    let record4 = {};
     try {
-      record3 = JSON.parse(await ctx.storage.read() || "{}");
+      record4 = JSON.parse(await ctx.storage.read() || "{}");
     } catch {
     }
-    if (typeof record3.token !== "string")
+    if (typeof record4.token !== "string")
       await ctx.storage.write(signedOutRecord(ctx));
   }).catch(() => {
   });
@@ -31124,12 +31286,12 @@ async function checkWaiting(ctx) {
     return;
   if (ctx.waiting.length !== before) {
     await writeSession(ctx, async () => {
-      let record3 = {};
+      let record4 = {};
       try {
-        record3 = JSON.parse(await ctx.storage.read() || "{}");
+        record4 = JSON.parse(await ctx.storage.read() || "{}");
       } catch {
       }
-      if (typeof record3.token !== "string")
+      if (typeof record4.token !== "string")
         await ctx.storage.write(signedOutRecord(ctx));
     }).catch(() => {
     });
@@ -31142,12 +31304,12 @@ async function parkUnpaidSession(ctx) {
   await writeSession(ctx, async () => {
     if (ctx.current.pro || !ctx.current.connected)
       return;
-    let record3 = {};
+    let record4 = {};
     try {
-      record3 = JSON.parse(await ctx.storage.read() || "{}");
+      record4 = JSON.parse(await ctx.storage.read() || "{}");
     } catch {
     }
-    if (typeof record3.token !== "string" || typeof record3.origin !== "string")
+    if (typeof record4.token !== "string" || typeof record4.origin !== "string")
       return;
     let currentOrigin;
     try {
@@ -31155,11 +31317,11 @@ async function parkUnpaidSession(ctx) {
     } catch {
       return;
     }
-    if (record3.origin !== currentOrigin)
+    if (record4.origin !== currentOrigin)
       return;
-    if (typeof record3.checkoutUrl === "string")
+    if (typeof record4.checkoutUrl === "string")
       return;
-    const response = await entitlement(record3.origin, record3.token).catch(() => null);
+    const response = await entitlement(record4.origin, record4.token).catch(() => null);
     if (!response?.ok)
       return;
     const latest = await response.json().catch(() => null);
@@ -31173,8 +31335,8 @@ async function parkUnpaidSession(ctx) {
     ctx.lastCheck = 0;
     const now = Date.now();
     ctx.waiting = [
-      ...ctx.waiting.filter((w) => w.token !== record3.token),
-      { origin: record3.origin, token: record3.token, email: ctx.lastSignIn ?? "", since: now, fastUntil: now + WAIT_FAST_FOR_MS }
+      ...ctx.waiting.filter((w) => w.token !== record4.token),
+      { origin: record4.origin, token: record4.token, email: ctx.lastSignIn ?? "", since: now, fastUntil: now + WAIT_FAST_FOR_MS }
     ].slice(-MAX_WAITING);
     await ctx.storage.write(signedOutRecord(ctx));
     update(ctx, false);
@@ -31182,18 +31344,18 @@ async function parkUnpaidSession(ctx) {
   scheduleWait(ctx, ctx.waitPollMs);
 }
 
-// ../../packages/kit-node/dist/license/trial.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-node/dist/license/trial.js
 function hydrateSession(ctx) {
   return ctx.hydrated ??= (async () => {
     try {
-      const record3 = JSON.parse(await ctx.storage.read() || "{}");
-      const remembered = record3.lastSignIn;
+      const record4 = JSON.parse(await ctx.storage.read() || "{}");
+      const remembered = record4.lastSignIn;
       if (typeof remembered === "string" && remembered.trim() && !ctx.lastSignIn) {
         ctx.lastSignIn = remembered.trim().slice(0, 254);
         ctx.current = { ...ctx.current, lastSignIn: ctx.lastSignIn };
       }
-      if (typeof record3.token !== "string" && Array.isArray(record3.waiting) && !ctx.waiting.length) {
-        ctx.waiting = record3.waiting.filter(isWaitingToken).slice(-MAX_WAITING);
+      if (typeof record4.token !== "string" && Array.isArray(record4.waiting) && !ctx.waiting.length) {
+        ctx.waiting = record4.waiting.filter(isWaitingToken).slice(-MAX_WAITING);
         scheduleWait(ctx, ctx.waitPollMs);
       }
     } catch {
@@ -31265,7 +31427,7 @@ function countForReview(ctx, event2, count) {
   });
 }
 
-// ../../packages/kit-node/dist/license/telemetry.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-node/dist/license/telemetry.js
 var PASSIVE_TELEMETRY_EVENTS = /* @__PURE__ */ new Set([
   "plugin_activate",
   "plugin_install",
@@ -31288,14 +31450,14 @@ function inferNodeHost(kit) {
   if (process.env.ANTIGRAVITY_CONFIG_DIR)
     return "antigravity";
   if (process.env.VSCODE_PID || process.env.TERM_PROGRAM === "vscode") {
-    const app = (process.env.VSCODE_NLS_CONFIG || process.execPath || "").toLowerCase();
-    if (app.includes("cursor"))
+    const app2 = (process.env.VSCODE_NLS_CONFIG || process.execPath || "").toLowerCase();
+    if (app2.includes("cursor"))
       return "cursor";
-    if (app.includes("windsurf"))
+    if (app2.includes("windsurf"))
       return "windsurf";
-    if (app.includes("trae"))
+    if (app2.includes("trae"))
       return "trae";
-    if (app.includes("qoder"))
+    if (app2.includes("qoder"))
       return "qoder";
     return "vscode";
   }
@@ -31440,7 +31602,7 @@ async function flushTelemetry(ctx) {
   await sendPendingTelemetry(ctx);
 }
 
-// ../../packages/kit-node/dist/license/new-version.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-node/dist/license/new-version.js
 function isNewer(latest, current) {
   const parse7 = (v) => /^(\d+)\.(\d+)\.(\d+)$/.exec(v ?? "")?.slice(1).map(Number);
   const a = parse7(latest), b = parse7(current);
@@ -31460,15 +31622,15 @@ function updateSteps(host, entry = process.argv[1] ?? "") {
     return void 0;
   const cached3 = /\/\.(claude|codex|qoder|codebuddy)[^/]*\/(?:.*\/)?plugins\/cache\/([^/]+)\/([^/]+)\//.exec(path2);
   if (cached3 && SAFE_NAME.test(cached3[2]) && SAFE_NAME.test(cached3[3])) {
-    const [, app, market, name] = cached3;
-    if (app === "claude") {
+    const [, app2, market, name] = cached3;
+    if (app2 === "claude") {
       if (/^(?:claude|anthropic)-/.test(market))
         return void 0;
       return { how: "command", command: `claude plugin update ${name}@${market}` };
     }
-    if (app === "codex")
+    if (app2 === "codex")
       return { how: "command", command: "codex plugin marketplace upgrade" };
-    if (app === "qoder")
+    if (app2 === "qoder")
       return { how: "command", command: `qodercli plugins update ${name}` };
     return { how: "market" };
   }
@@ -31482,7 +31644,7 @@ function updateSteps(host, entry = process.argv[1] ?? "") {
   return void 0;
 }
 
-// ../../packages/kit-node/dist/license/session.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-node/dist/license/session.js
 var OFFLINE_PRO_GRACE_MS = 7 * 24 * 60 * 6e4;
 var CLOCK_SKEW_MS = 5e3;
 var PRO_RECHECK_STAMP_MS = 12 * 60 * 6e4;
@@ -31601,12 +31763,12 @@ async function rememberSignIn(ctx, id) {
   ctx.lastSignIn = clean;
   ctx.current = { ...ctx.current, lastSignIn: ctx.lastSignIn };
   await writeSession(ctx, async () => {
-    let record3 = {};
+    let record4 = {};
     try {
-      record3 = JSON.parse(await ctx.storage.read() || "{}");
+      record4 = JSON.parse(await ctx.storage.read() || "{}");
     } catch {
     }
-    await ctx.storage.write(JSON.stringify({ ...record3, lastSignIn: ctx.lastSignIn }));
+    await ctx.storage.write(JSON.stringify({ ...record4, lastSignIn: ctx.lastSignIn }));
   }).catch(() => {
   });
 }
@@ -31626,8 +31788,8 @@ async function loadApplePurchase(ctx) {
 }
 async function storedSessionIsPro(ctx, origin) {
   try {
-    const record3 = JSON.parse(await ctx.storage.read() || "{}");
-    return record3.origin === origin && typeof record3.token === "string" && !record3.proPieces && typeof record3.proVerifiedAt === "number" && record3.proVerifiedAt <= Date.now() + CLOCK_SKEW_MS && Date.now() - record3.proVerifiedAt < OFFLINE_PRO_GRACE_MS;
+    const record4 = JSON.parse(await ctx.storage.read() || "{}");
+    return record4.origin === origin && typeof record4.token === "string" && !record4.proPieces && typeof record4.proVerifiedAt === "number" && record4.proVerifiedAt <= Date.now() + CLOCK_SKEW_MS && Date.now() - record4.proVerifiedAt < OFFLINE_PRO_GRACE_MS;
   } catch {
     return false;
   }
@@ -31728,35 +31890,35 @@ async function rememberProCheck(ctx, token, active, account) {
     if (version3 !== ctx.generation || ctx.disposed)
       return;
     const before = await storageStamp(ctx.storage);
-    let record3;
+    let record4;
     try {
-      record3 = JSON.parse(await ctx.storage.read() || "{}");
+      record4 = JSON.parse(await ctx.storage.read() || "{}");
     } catch {
       return;
     }
-    if (record3.token !== token)
+    if (record4.token !== token)
       return;
-    const at = typeof record3.proVerifiedAt === "number" ? record3.proVerifiedAt : void 0;
+    const at = typeof record4.proVerifiedAt === "number" ? record4.proVerifiedAt : void 0;
     const pieces = !ctx.ownsAll && ctx.pieces.length ? ctx.pieces : void 0;
     active ||= Boolean(pieces);
-    const unchanged = JSON.stringify(record3.proPieces) === JSON.stringify(pieces);
+    const unchanged = JSON.stringify(record4.proPieces) === JSON.stringify(pieces);
     if (active ? unchanged && at !== void 0 && Date.now() - at < PRO_RECHECK_STAMP_MS && at <= Date.now() : at === void 0)
       return;
     if (version3 !== ctx.generation || ctx.disposed || await storageStamp(ctx.storage) !== before)
       return;
-    const { proVerifiedAt: _at, proAccount: _account, proPieces: _pieces, ...rest } = record3;
+    const { proVerifiedAt: _at, proAccount: _account, proPieces: _pieces, ...rest } = record4;
     await ctx.storage.write(JSON.stringify(active ? { ...rest, proVerifiedAt: Date.now(), ...pieces && { proPieces: pieces }, ...account && { proAccount: account } } : rest));
   }).catch(() => {
   });
 }
-async function settlePendingToken(ctx, record3, version3) {
-  const pending = record3.pendingToken;
+async function settlePendingToken(ctx, record4, version3) {
+  const pending = record4.pendingToken;
   if (typeof pending !== "string")
-    return record3;
+    return record4;
   let promote = false;
   let gone = false;
   try {
-    const response = await entitlement(record3.origin, pending);
+    const response = await entitlement(record4.origin, pending);
     if (response.status === 401)
       gone = true;
     else if (response.ok) {
@@ -31766,13 +31928,13 @@ async function settlePendingToken(ctx, record3, version3) {
   } catch {
   }
   if (!promote && !gone)
-    return record3;
+    return record4;
   return await writeSession(ctx, async () => {
     if (version3 !== ctx.generation || ctx.disposed)
-      return record3;
+      return record4;
     const latest = JSON.parse(await ctx.storage.read() || "{}");
-    if (latest.origin !== record3.origin || latest.token !== record3.token || latest.pendingToken !== pending)
-      return record3;
+    if (latest.origin !== record4.origin || latest.token !== record4.token || latest.pendingToken !== pending)
+      return record4;
     const { pendingToken: _token, pendingCheckoutUrl, ...kept } = latest;
     let next = kept;
     if (promote) {
@@ -31781,7 +31943,7 @@ async function settlePendingToken(ctx, record3, version3) {
     }
     await ctx.storage.write(JSON.stringify(next));
     return next;
-  }).catch(() => record3);
+  }).catch(() => record4);
 }
 function refresh(ctx, fetchCatalog = true) {
   if (ctx.connection)
@@ -31811,29 +31973,29 @@ function refresh(ctx, fetchCatalog = true) {
         return;
       if (!stored)
         return update(ctx, false);
-      let record3 = JSON.parse(stored);
-      if (record3.origin !== origin || typeof record3.token !== "string")
+      let record4 = JSON.parse(stored);
+      if (record4.origin !== origin || typeof record4.token !== "string")
         return update(ctx, false);
-      record3 = await settlePendingToken(ctx, record3, version3);
+      record4 = await settlePendingToken(ctx, record4, version3);
       if (version3 !== ctx.generation || ctx.disposed)
         return;
-      token = record3.token;
-      const verifiedAt = record3.proVerifiedAt;
+      token = record4.token;
+      const verifiedAt = record4.proVerifiedAt;
       if (typeof verifiedAt === "number" && verifiedAt <= Date.now() + CLOCK_SKEW_MS && Date.now() - verifiedAt < OFFLINE_PRO_GRACE_MS) {
-        offlinePro = { ...ctx.kit.config.pieces && Array.isArray(record3.proPieces) && { pieces: readPieces(record3.proPieces) }, ...typeof record3.proAccount === "string" && { account: record3.proAccount.slice(0, 64) } };
+        offlinePro = { ...ctx.kit.config.pieces && Array.isArray(record4.proPieces) && { pieces: readPieces(record4.proPieces) }, ...typeof record4.proAccount === "string" && { account: record4.proAccount.slice(0, 64) } };
       }
-      const response = await entitlement(origin, record3.token);
+      const response = await entitlement(origin, record4.token);
       if (version3 !== ctx.generation || ctx.disposed)
         return;
       if (response.status === 401) {
-        if (typeof record3.pendingToken === "string") {
+        if (typeof record4.pendingToken === "string") {
           token = void 0;
-          const pending = record3.pendingToken;
+          const pending = record4.pendingToken;
           return await writeSession(ctx, async () => {
             if (version3 !== ctx.generation || ctx.disposed)
               return;
             const latest = JSON.parse(await ctx.storage.read() || "{}");
-            if (latest.token !== record3.token || latest.pendingToken !== pending)
+            if (latest.token !== record4.token || latest.pendingToken !== pending)
               return;
             const checkoutUrl = latest.pendingCheckoutUrl;
             await ctx.storage.write(sessionRecord(ctx, { origin, token: pending, ...typeof checkoutUrl === "string" && { checkoutUrl } }));
@@ -31854,7 +32016,7 @@ function refresh(ctx, fetchCatalog = true) {
             return;
           try {
             const latest = JSON.parse(await ctx.storage.read() || "{}");
-            if (typeof latest.token === "string" && latest.token !== record3.token)
+            if (typeof latest.token === "string" && latest.token !== record4.token)
               return;
             if (!ctx.lastSignIn && typeof latest.lastSignIn === "string" && latest.lastSignIn.trim()) {
               ctx.lastSignIn = latest.lastSignIn.trim().slice(0, 254);
@@ -31872,12 +32034,12 @@ function refresh(ctx, fetchCatalog = true) {
       if (version3 !== ctx.generation || ctx.disposed)
         return;
       if (state.connected === true && state.active !== true && ctx.appleTx?.signedTransactionInfo) {
-        if (await bindApplePurchaseToToken(ctx, origin, record3.token, ctx.appleTx))
+        if (await bindApplePurchaseToToken(ctx, origin, record4.token, ctx.appleTx))
           state.active = true;
       }
       applyEntitlement(ctx, state);
       if (state.connected === true || state.pending !== true)
-        await rememberProCheck(ctx, record3.token, serverSaysPro(ctx, state), ctx.current.account);
+        await rememberProCheck(ctx, record4.token, serverSaysPro(ctx, state), ctx.current.account);
       delay = !unlocks(ctx, state) && (state.pending === true || Date.now() < ctx.fastPollUntil) ? 2500 : 6e4;
     } catch {
       const awaited = Date.now() < ctx.fastPollUntil;
@@ -31901,7 +32063,7 @@ function refresh(ctx, fetchCatalog = true) {
   return ctx.connection;
 }
 
-// ../../packages/kit-node/dist/license/account.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-node/dist/license/account.js
 function maskPhone(phone) {
   const clean = phone.trim();
   const at = clean.indexOf("@");
@@ -31990,9 +32152,9 @@ async function signInByPhone(ctx, phone, code, localeHint, wechatTransactionId) 
     try {
       const stored = await ctx.storage.read();
       if (stored) {
-        const record3 = JSON.parse(stored);
-        if (record3.origin === origin && typeof record3.token === "string")
-          existingToken = record3.token;
+        const record4 = JSON.parse(stored);
+        if (record4.origin === origin && typeof record4.token === "string")
+          existingToken = record4.token;
       }
     } catch {
     }
@@ -32142,9 +32304,9 @@ async function syncApplePurchase(ctx, tx) {
     let signedInToken;
     if (stored) {
       try {
-        const record3 = JSON.parse(stored);
-        if (record3.origin === origin && typeof record3.token === "string")
-          signedInToken = record3.token;
+        const record4 = JSON.parse(stored);
+        if (record4.origin === origin && typeof record4.token === "string")
+          signedInToken = record4.token;
       } catch {
       }
     }
@@ -32187,10 +32349,10 @@ async function revokeApplePurchase(ctx, tx) {
     const origin = billingOrigin(ctx.kit, ctx.getOrigin());
     const stored = await ctx.storage.read();
     if (stored) {
-      const record3 = JSON.parse(stored);
-      if (record3.origin === origin && typeof record3.token === "string") {
+      const record4 = JSON.parse(stored);
+      if (record4.origin === origin && typeof record4.token === "string") {
         if (txId && signedInfo) {
-          await bindApplePurchaseToToken(ctx, origin, record3.token, {
+          await bindApplePurchaseToToken(ctx, origin, record4.token, {
             transactionId: txId,
             originalTransactionId: tx?.originalTransactionId ?? prevTx?.originalTransactionId ?? txId,
             signedTransactionInfo: signedInfo,
@@ -32310,7 +32472,7 @@ async function deactivate(ctx) {
   }
 }
 
-// ../../packages/kit-node/dist/license/checkout.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-node/dist/license/checkout.js
 var NEEDS_PHONE_REUSE_MS = 10 * 6e4;
 async function connect(ctx, mode, localeHint) {
   if (ctx.loginOnly && mode !== "restore")
@@ -32325,9 +32487,9 @@ async function connect(ctx, mode, localeHint) {
   try {
     const stored = await ctx.storage.read();
     if (stored) {
-      const record3 = JSON.parse(stored);
-      if (record3.origin === origin && typeof record3.token === "string")
-        existingToken = record3.token;
+      const record4 = JSON.parse(stored);
+      if (record4.origin === origin && typeof record4.token === "string")
+        existingToken = record4.token;
     }
   } catch {
   }
@@ -32392,21 +32554,21 @@ async function orderPro(ctx, localeHint, options) {
     return hit;
   }
   const version3 = ctx.generation;
-  let record3;
+  let record4;
   try {
     const stored = await ctx.storage.read();
     if (stored)
-      record3 = JSON.parse(stored);
+      record4 = JSON.parse(stored);
   } catch {
   }
-  if (record3?.origin === origin && typeof record3.token === "string") {
-    const rights = await entitlement(origin, record3.token).catch(() => null);
+  if (record4?.origin === origin && typeof record4.token === "string") {
+    const rights = await entitlement(origin, record4.token).catch(() => null);
     if (rights?.ok) {
       const ent = await rights.json().catch(() => null);
       if (ent && unlocks(ctx, ent)) {
         applyEntitlement(ctx, ent);
         if (serverSaysPro(ctx, ent) || ctx.pieces.length)
-          await rememberProCheck(ctx, record3.token, serverSaysPro(ctx, ent), ctx.current.account);
+          await rememberProCheck(ctx, record4.token, serverSaysPro(ctx, ent), ctx.current.account);
         schedule(ctx, 6e4);
         return { status: "active", state: ctx.current };
       }
@@ -32462,16 +32624,16 @@ async function orderPro(ctx, localeHint, options) {
     }
     throw new Error(`Invalid ${ctx.kit.config.appName} checkout response.`);
   };
-  const existingCookie = record3?.origin === origin && typeof record3.cookie === "string" ? record3.cookie : void 0;
-  if (record3?.origin === origin && typeof record3.checkoutUrl === "string" && typeof record3.token === "string") {
-    const existing = await requestOrder(record3.checkoutUrl, record3.token, existingCookie, false);
+  const existingCookie = record4?.origin === origin && typeof record4.cookie === "string" ? record4.cookie : void 0;
+  if (record4?.origin === origin && typeof record4.checkoutUrl === "string" && typeof record4.token === "string") {
+    const existing = await requestOrder(record4.checkoutUrl, record4.token, existingCookie, false);
     if (existing) {
       const mismatchedMethod = Boolean(paymentLocale) && (loc === "zh" ? existing.status === "redirect" : existing.status === "qr");
       if (!mismatchedMethod)
         return existing;
     }
   }
-  const existingToken = record3?.origin === origin && typeof record3.token === "string" ? record3.token : void 0;
+  const existingToken = record4?.origin === origin && typeof record4.token === "string" ? record4.token : void 0;
   const waiting = ctx.pendingCheckout;
   if (waiting && waiting.origin === origin && waiting.locale === loc && waiting.forToken === existingToken && Date.now() - (waiting.at ?? 0) < NEEDS_PHONE_REUSE_MS) {
     return { status: "needsPhone" };
@@ -32484,7 +32646,7 @@ async function orderPro(ctx, localeHint, options) {
   return { status: "needsPhone" };
 }
 
-// ../../packages/kit-node/dist/license/feedback.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-node/dist/license/feedback.js
 var FeedbackServiceError = class extends Error {
   status;
   constructor(status3, message) {
@@ -32500,9 +32662,9 @@ async function readStoredToken(ctx, origin) {
     const stored = await ctx.storage.read();
     if (!stored)
       return void 0;
-    const record3 = JSON.parse(stored);
-    if (record3.origin === origin && typeof record3.token === "string" && /^[A-Za-z0-9_-]{43}$/.test(record3.token)) {
-      return record3.token;
+    const record4 = JSON.parse(stored);
+    if (record4.origin === origin && typeof record4.token === "string" && /^[A-Za-z0-9_-]{43}$/.test(record4.token)) {
+      return record4.token;
     }
   } catch {
   }
@@ -32640,7 +32802,7 @@ async function replyFeedback(ctx, id, input2, hostHint) {
   return normalizeTicket(await parseFeedbackResponse(res, "Unable to send reply."));
 }
 
-// ../../packages/kit-node/dist/license/kit.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-node/dist/license/kit.js
 function createLicenseKit(config4) {
   const kit = {
     config: { localeHeader: "x-yunfan-locale", pendingTokenHeaders: ["x-yunfan-pending-token"], ...config4 },
@@ -32754,7 +32916,7 @@ function createLicenseKit(config4) {
   };
 }
 
-// ../../packages/kit-node/dist/promo-ask.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-node/dist/promo-ask.js
 var promoFormOf = (value) => value === "inline" ? "inline" : "popup";
 async function answerPromoAsk(context, ask) {
   try {
@@ -32792,7 +32954,7 @@ async function answerPromoAsk(context, ask) {
   }
 }
 
-// ../../packages/kit-node/dist/account-routes.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-node/dist/account-routes.js
 var DEFAULT_MAX_BODY = 64 * 1024;
 var FEEDBACK_MAX_BODY = 3 * 1024 * 1024;
 var LOOPBACK_HOST = /^(?:127\.0\.0\.1|localhost|\[::1\])(?::[0-9]+)?$/;
@@ -32805,7 +32967,7 @@ var FEEDBACK_CATEGORIES = /* @__PURE__ */ new Set(["bug", "feature", "billing", 
 var PROMO_EVENTS = /* @__PURE__ */ new Set(["shown", "clicked", "dismissed", "dismissed_app", "opted_out"]);
 var GET_PATHS = /* @__PURE__ */ new Set(["state", "events", "feedback", "feedback-thread"]);
 var POST_PATHS = /* @__PURE__ */ new Set(["checkout", "order-pro", "phone-send", "phone-verify", "signout", "subscription-cancel", "refund-order", "track", "feedback", "feedback-reply", "review-open"]);
-var PROMO_PATHS = /* @__PURE__ */ new Set(["promo", "promo-tools", "promo-event", "promo-off"]);
+var PROMO_PATHS = /* @__PURE__ */ new Set(["promo", "promo-tools", "promo-event", "promo-off", "promo-preference"]);
 var Refusal = class extends Error {
   status;
   body;
@@ -33126,6 +33288,14 @@ data: ${JSON.stringify(shown)}
         }, tools ? { tools: true } : { form: body.form, placement: body.placement, seenMs: body.seenMs });
         return tools ? { tools: reply.tools ?? [] } : { item: reply.item, ...reply.retryInMs && { retryInMs: reply.retryInMs } };
       }
+      case "promo-preference": {
+        if (!promo.kit.preference)
+          throw new Refusal(501, "not supported", { error: "not supported" });
+        const v = body.value;
+        if (v !== void 0 && v !== "personal" && v !== "standard" && v !== "off")
+          throw new Refusal(400, "invalid preference", { error: "invalid preference" });
+        return { value: promo.kit.preference(v) };
+      }
       case "promo-event": {
         const id = text2(body.id);
         const event2 = text2(body.event);
@@ -33240,10 +33410,10 @@ data: ${JSON.stringify(shown)}
   };
 }
 
-// ../../packages/kit-node/dist/stop.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-node/dist/stop.js
 var STOP_FRESH_MS = 3 * 6e4;
 
-// ../../packages/kit-studio/dist/index.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-studio/dist/index.js
 var hash2 = (x2) => (0, import_node_crypto4.createHash)("sha256").update(x2 instanceof Uint8Array ? x2 : JSON.stringify(x2)).digest("hex");
 var ref = external_exports.string().regex(/^[a-z]+_[0-9a-f]{24}$/);
 var path = external_exports.string().min(1).max(512);
@@ -33430,7 +33600,7 @@ function status(code) {
   return ["LOCAL_ONLY", "OUT_OF_SCOPE", "PRO_REQUIRED", "CONFIRM_REQUIRED"].includes(code) ? 403 : code === "REF_EXPIRED" || code === "NOT_FOUND" ? 404 : /CHANGED|CONFLICT|EXISTS|PENDING/.test(code) ? 409 : /LIMIT/.test(code) ? 413 : code === "UNAVAILABLE" ? 503 : code === "PROCESS_FAILED" ? 422 : 400;
 }
 
-// ../../node_modules/fflate/esm/index.mjs
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/fflate/esm/index.mjs
 var import_module = require("module");
 var require2 = (0, import_module.createRequire)("/");
 var _a3;
@@ -33920,10 +34090,10 @@ function unzipSync(data, opts) {
   return files;
 }
 
-// ../../packages/kit-office/dist/index.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-office/dist/index.js
 var import_saxes = __toESM(require_saxes(), 1);
 
-// ../../node_modules/csv-parse/lib/api/CsvError.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/csv-parse/lib/api/CsvError.js
 var CsvError = class _CsvError extends Error {
   constructor(code, message, options, ...contexts) {
     if (Array.isArray(message)) message = message.join(" ").trim();
@@ -33941,12 +34111,12 @@ var CsvError = class _CsvError extends Error {
   }
 };
 
-// ../../node_modules/csv-parse/lib/utils/is_object.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/csv-parse/lib/utils/is_object.js
 var is_object = function(obj) {
   return typeof obj === "object" && obj !== null && !Array.isArray(obj);
 };
 
-// ../../node_modules/csv-parse/lib/api/normalize_columns_array.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/csv-parse/lib/api/normalize_columns_array.js
 var normalize_columns_array = function(columns) {
   const normalizedColumns = [];
   for (let i2 = 0, l = columns.length; i2 < l; i2++) {
@@ -33975,7 +34145,7 @@ var normalize_columns_array = function(columns) {
   return normalizedColumns;
 };
 
-// ../../node_modules/csv-parse/lib/utils/ResizeableBuffer.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/csv-parse/lib/utils/ResizeableBuffer.js
 var ResizeableBuffer = class {
   constructor(size = 100) {
     this.size = size;
@@ -34039,7 +34209,7 @@ var ResizeableBuffer = class {
 };
 var ResizeableBuffer_default = ResizeableBuffer;
 
-// ../../node_modules/csv-parse/lib/api/init_state.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/csv-parse/lib/api/init_state.js
 var init_state = function(options) {
   const timchars = [
     // Basic Latin
@@ -34154,14 +34324,14 @@ var init_state = function(options) {
   };
 };
 
-// ../../node_modules/csv-parse/lib/utils/underscore.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/csv-parse/lib/utils/underscore.js
 var underscore = function(str) {
   return str.replace(/([A-Z])/g, function(_, match) {
     return "_" + match.toLowerCase();
   });
 };
 
-// ../../node_modules/csv-parse/lib/api/normalize_options.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/csv-parse/lib/api/normalize_options.js
 var normalize_options = function(opts) {
   const options = {};
   for (const opt2 in opts) {
@@ -34747,7 +34917,7 @@ var normalize_options = function(opts) {
   return options;
 };
 
-// ../../node_modules/csv-parse/lib/utils/delimiter_discover.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/csv-parse/lib/utils/delimiter_discover.js
 var delimiter_discover = function(records, options) {
   if (!options) {
     ({ delimiter_auto: options } = normalize_options({ delimiter_auto: true }));
@@ -34759,7 +34929,7 @@ var delimiter_discover = function(records, options) {
     records = ((data) => {
       const records2 = [];
       const parser = transform2({ delimiter: [] });
-      const push = (record3) => records2.push(record3);
+      const push = (record4) => records2.push(record4);
       const close = () => {
       };
       const error63 = parser.parse(data, true, push, close);
@@ -34768,9 +34938,9 @@ var delimiter_discover = function(records, options) {
     })(records);
   }
   const info = Array(127).fill().map(() => ({ lines: [] }));
-  records.map(([record3], line) => {
-    for (let i2 = 0, l = record3.length; i2 < l; i2++) {
-      const code = record3.charCodeAt(i2);
+  records.map(([record4], line) => {
+    for (let i2 = 0, l = record4.length; i2 < l; i2++) {
+      const code = record4.charCodeAt(i2);
       if (info[code].lines[line] === void 0) info[code].lines[line] = 0;
       info[code].lines[line]++;
     }
@@ -34797,9 +34967,9 @@ var std = function(array3) {
   );
 };
 
-// ../../node_modules/csv-parse/lib/api/index.js
-var isRecordEmpty = function(record3) {
-  return record3.every(
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/csv-parse/lib/api/index.js
+var isRecordEmpty = function(record4) {
+  return record4.every(
     (field) => field == null || field.toString && field.toString().trim() === ""
   );
 };
@@ -35211,17 +35381,17 @@ var transform2 = function(original_options = {}) {
         raw,
         skip_records_with_empty_values
       } = this.options;
-      const { enabled, record: record3 } = this.state;
+      const { enabled, record: record4 } = this.state;
       if (enabled === false) {
         return this.__resetRecord();
       }
-      const recordLength = record3.length;
+      const recordLength = record4.length;
       if (columns === true) {
-        if (skip_records_with_empty_values === true && isRecordEmpty(record3)) {
+        if (skip_records_with_empty_values === true && isRecordEmpty(record4)) {
           this.__resetRecord();
           return;
         }
-        return this.__firstLineToColumns(record3);
+        return this.__firstLineToColumns(record4);
       }
       if (columns === false && this.info.records === 0) {
         this.state.expectedRecordLength = recordLength;
@@ -35237,7 +35407,7 @@ var transform2 = function(original_options = {}) {
           this.options,
           this.__infoField(),
           {
-            record: record3
+            record: record4
           }
         ) : new CsvError(
           "CSV_RECORD_INCONSISTENT_COLUMNS",
@@ -35250,7 +35420,7 @@ var transform2 = function(original_options = {}) {
           this.options,
           this.__infoField(),
           {
-            record: record3
+            record: record4
           }
         );
         if (relax_column_count === true || relax_column_count_less === true && recordLength < this.state.expectedRecordLength || relax_column_count_more === true && recordLength > this.state.expectedRecordLength) {
@@ -35261,7 +35431,7 @@ var transform2 = function(original_options = {}) {
           if (finalErr) return finalErr;
         }
       }
-      if (skip_records_with_empty_values === true && isRecordEmpty(record3)) {
+      if (skip_records_with_empty_values === true && isRecordEmpty(record4)) {
         this.__resetRecord();
         return;
       }
@@ -35275,17 +35445,17 @@ var transform2 = function(original_options = {}) {
         const { objname } = this.options;
         if (columns !== false) {
           const obj = {};
-          for (let i2 = 0, l = record3.length; i2 < l; i2++) {
+          for (let i2 = 0, l = record4.length; i2 < l; i2++) {
             if (columns[i2] === void 0 || columns[i2].disabled) continue;
             if (group_columns_by_name === true && Object.hasOwn(obj, columns[i2].name)) {
               if (Array.isArray(obj[columns[i2].name])) {
-                obj[columns[i2].name] = obj[columns[i2].name].concat(record3[i2]);
+                obj[columns[i2].name] = obj[columns[i2].name].concat(record4[i2]);
               } else {
-                obj[columns[i2].name] = [obj[columns[i2].name], record3[i2]];
+                obj[columns[i2].name] = [obj[columns[i2].name], record4[i2]];
               }
             } else {
               Object.defineProperty(obj, columns[i2].name, {
-                value: record3[i2],
+                value: record4[i2],
                 enumerable: true,
                 writable: true,
                 configurable: true
@@ -35317,12 +35487,12 @@ var transform2 = function(original_options = {}) {
         } else {
           if (raw === true || info2 === true) {
             const extRecord = Object.assign(
-              { record: record3 },
+              { record: record4 },
               raw === true ? { raw: this.state.rawBuffer.toString(encoding) } : {},
               info2 === true ? { info: this.__infoRecord() } : {}
             );
             const err2 = this.__push(
-              objname === void 0 ? extRecord : [record3[objname], extRecord],
+              objname === void 0 ? extRecord : [record4[objname], extRecord],
               push
             );
             if (err2) {
@@ -35330,7 +35500,7 @@ var transform2 = function(original_options = {}) {
             }
           } else {
             const err2 = this.__push(
-              objname === void 0 ? record3 : [record3[objname], record3],
+              objname === void 0 ? record4 : [record4[objname], record4],
               push
             );
             if (err2) {
@@ -35341,10 +35511,10 @@ var transform2 = function(original_options = {}) {
       }
       this.__resetRecord();
     },
-    __firstLineToColumns: function(record3) {
+    __firstLineToColumns: function(record4) {
       const { firstLineToHeaders } = this.state;
       try {
-        const headers = firstLineToHeaders === void 0 ? record3 : firstLineToHeaders.call(null, record3);
+        const headers = firstLineToHeaders === void 0 ? record4 : firstLineToHeaders.call(null, record4);
         if (!Array.isArray(headers)) {
           return this.__error(
             new CsvError(
@@ -35404,21 +35574,21 @@ var transform2 = function(original_options = {}) {
       this.state.field.reset();
       this.state.wasQuoting = false;
     },
-    __push: function(record3, push) {
+    __push: function(record4, push) {
       const { on_record } = this.options;
       if (on_record !== void 0) {
         const info2 = this.__infoRecord();
         try {
-          record3 = on_record.call(null, record3, info2);
+          record4 = on_record.call(null, record4, info2);
         } catch (err2) {
           return err2;
         }
-        if (record3 === void 0 || record3 === null) {
+        if (record4 === void 0 || record4 === null) {
           return;
         }
       }
       this.info.bytes_records += this.info.bytes;
-      push(record3);
+      push(record4);
     },
     // Return a tuple with the error and the casted value
     __cast: function(field) {
@@ -35607,17 +35777,17 @@ var transform2 = function(original_options = {}) {
   };
 };
 
-// ../../node_modules/csv-parse/lib/sync.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/node_modules/csv-parse/lib/sync.js
 var parse4 = function(data, opts = {}) {
   if (typeof data === "string") {
     data = Buffer.from(data);
   }
   const records = opts && opts.objname ? /* @__PURE__ */ Object.create(null) : [];
   const parser = transform2(opts);
-  const push = (record3) => {
-    if (parser.options.objname === void 0) records.push(record3);
+  const push = (record4) => {
+    if (parser.options.objname === void 0) records.push(record4);
     else {
-      records[record3[0]] = record3[1];
+      records[record4[0]] = record4[1];
     }
   };
   const close = () => {
@@ -35627,7 +35797,7 @@ var parse4 = function(data, opts = {}) {
   return records;
 };
 
-// ../../packages/kit-office/dist/index.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-office/dist/index.js
 var import_node_path6 = require("node:path");
 function requireValid(ok) {
   if (!ok)
@@ -36138,7 +36308,7 @@ var import_node_path8 = require("node:path");
 // package.json
 var package_default = {
   name: "runwatch",
-  version: "0.1.6",
+  version: "0.1.7",
   private: true,
   type: "module",
   description: "\u5B9A\u65F6\u4EFB\u52A1\u5DE1\u68C0\uFF1A\u6838\u5BF9\u8BA1\u5212\u56DE\u6267\u548C\u62A5\u8868\u4E1A\u52A1\u65E5\uFF0C\u533A\u5206\u6295\u9012\u3001\u6267\u884C\u3001\u6A21\u578B\u548C\u6587\u4EF6\u8BC1\u636E\u3002\u79BB\u7EBF\u6838\u5BF9\uFF0C\u4E0D\u81EA\u52A8\u91CD\u8DD1\uFF0C\u672C\u673A\u5904\u7406\u3002",
@@ -36210,10 +36380,10 @@ var import_node_child_process2 = require("node:child_process");
 var import_node_fs16 = require("node:fs");
 var import_node_path20 = require("node:path");
 
-// node_modules/@modelcontextprotocol/sdk/dist/esm/server/stdio.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/@modelcontextprotocol/sdk/dist/esm/server/stdio.js
 var import_node_process = __toESM(require("node:process"), 1);
 
-// node_modules/zod/v4/core/util.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod/v4/core/util.js
 var util_exports2 = {};
 __export(util_exports2, {
   BIGINT_FORMAT_RANGES: () => BIGINT_FORMAT_RANGES2,
@@ -37069,7 +37239,7 @@ function constantCatch2(value) {
   return fn;
 }
 
-// node_modules/zod/v4/core/core.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod/v4/core/core.js
 var _a4;
 var _zodDesc2 = { value: void 0, enumerable: false };
 var _E2 = "captureStackTrace" in Error ? Error : null;
@@ -37187,7 +37357,7 @@ function config3(newConfig) {
   return globalConfig2;
 }
 
-// node_modules/zod/v4/core/errors.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod/v4/core/errors.js
 function _getMessage2() {
   const internals = this._zod;
   internals.message ?? (internals.message = JSON.stringify(internals.def, jsonStringifyReplacer2, 2));
@@ -37302,7 +37472,7 @@ function formatError2(error63, mapper = (issue3) => issue3.message) {
   return fieldErrors;
 }
 
-// node_modules/zod/v4/core/parse.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod/v4/core/parse.js
 function finalizeParams2(callee, params) {
   return { callee: params?.callee ?? callee, Err: params?.Err };
 }
@@ -37454,7 +37624,7 @@ var _safeDecodeAsync2 = (_Err) => async (schema, value, _ctx) => {
   return _safeParseAsync2(_Err)(schema, value, _ctx);
 };
 
-// node_modules/zod/v4/core/regexes.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod/v4/core/regexes.js
 var cuid4 = /^[cC][0-9a-z]{6,}$/;
 var cuid23 = /^[0-9a-z]+$/;
 var ulid3 = /^[0-7][0-9A-HJKMNP-TV-Za-hjkmnp-tv-z]{25}$/;
@@ -37506,14 +37676,14 @@ function datetime3(args2) {
   return new RegExp(`^${dateSource2}T(?:${timeRegex2})$`);
 }
 var anyString2 = /^[\s\S]{0,}$/;
-var integer2 = /^-?\d+$/;
+var integer3 = /^-?\d+$/;
 var number4 = /^-?\d+(?:\.\d+)?$/;
 var boolean4 = /^(?:true|false)$/i;
 var _null4 = /^null$/i;
 var lowercase2 = /^[^A-Z]*$/;
 var uppercase2 = /^[^a-z]*$/;
 
-// node_modules/zod/v4/core/checks.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod/v4/core/checks.js
 var $ZodCheck2 = /* @__PURE__ */ $constructor2("$ZodCheck", (inst, def) => {
   var _a6;
   inst._zod ?? (inst._zod = {});
@@ -37833,7 +38003,7 @@ var $ZodCheckOverwrite2 = /* @__PURE__ */ $constructor2("$ZodCheckOverwrite", (i
   };
 });
 
-// node_modules/zod/v4/core/doc.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod/v4/core/doc.js
 var Doc2 = class {
   constructor(args2 = [], closed2 = {}) {
     this.content = [];
@@ -37874,14 +38044,14 @@ ${content.join("\n")}
   }
 };
 
-// node_modules/zod/v4/core/versions.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod/v4/core/versions.js
 var version2 = {
   major: 4,
   minor: 6,
   patch: 7
 };
 
-// node_modules/zod/v4/core/schemas.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod/v4/core/schemas.js
 var $ZodType2 = /* @__PURE__ */ $constructor2("$ZodType", (inst, def) => {
   var _a6;
   inst ?? (inst = {});
@@ -39548,7 +39718,7 @@ function handleRefineResult2(result, payload, input2, inst) {
   }
 }
 
-// node_modules/zod/v4/core/memoizer.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod/v4/core/memoizer.js
 var $ZodCyclicError2 = class extends Error {
   constructor() {
     super(`Cannot parse a reference cycle that closes through a transform`);
@@ -39822,7 +39992,7 @@ function isBackEdge2(ctx, value) {
   return backEdges !== void 0 && isRef2(value) && backEdges.has(value);
 }
 
-// node_modules/zod/v4/locales/en.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod/v4/locales/en.js
 var error62 = () => {
   const Sizable = {
     string: { unit: "characters", verb: "to have" },
@@ -39947,7 +40117,7 @@ function en_default2() {
   };
 }
 
-// node_modules/zod/v4/core/registries.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod/v4/core/registries.js
 var _a5;
 var $ZodRegistry2 = class {
   constructor() {
@@ -39995,7 +40165,7 @@ function registry2() {
 (_a5 = globalThis).__zod_globalRegistry ?? (_a5.__zod_globalRegistry = registry2());
 var globalRegistry2 = globalThis.__zod_globalRegistry;
 
-// node_modules/zod/v4/core/api.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod/v4/core/api.js
 function snapshotChecks2(def) {
   if (def.checks)
     def.checks = [...def.checks];
@@ -40522,7 +40692,7 @@ function _check2(fn, params) {
   return ch;
 }
 
-// node_modules/zod/v4/core/to-json-schema.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod/v4/core/to-json-schema.js
 function assignProps2(target, ...sources) {
   for (const source of sources) {
     for (const key of Reflect.ownKeys(source)) {
@@ -41052,7 +41222,7 @@ var createStandardJSONSchemaMethod2 = (schema, io, processors = {}) => (params) 
   return finalize2(ctx, schema);
 };
 
-// node_modules/zod/v4/core/json-schema-processors.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod/v4/core/json-schema-processors.js
 var narrowMin2 = (agg, key, value) => {
   if (agg[key] === void 0 || value > agg[key])
     agg[key] = value;
@@ -41553,7 +41723,7 @@ function stringifyKeyNames2(bySchema, json2, visited) {
     return rest;
   rest.type = "string";
   if (!values)
-    rest.pattern = (types.includes("number") ? number4 : integer2).source;
+    rest.pattern = (types.includes("number") ? number4 : integer3).source;
   return rest;
 }
 var pendingRecords2 = /* @__PURE__ */ new WeakMap();
@@ -41564,8 +41734,8 @@ function rewriteKeyNames2(ctx) {
       bySchema.set(entry.schema, entry);
   }
   const rewrites = /* @__PURE__ */ new Map();
-  for (const record3 of pendingRecords2.get(ctx) ?? []) {
-    const seen = ctx.seen.get(record3);
+  for (const record4 of pendingRecords2.get(ctx) ?? []) {
+    const seen = ctx.seen.get(record4);
     const names = (seen?.def ?? seen?.schema)?.propertyNames;
     if (!names || names === true || rewrites.has(names))
       continue;
@@ -41800,7 +41970,7 @@ function toJSONSchema2(input2, params) {
   return finalize2(ctx, input2);
 }
 
-// node_modules/zod/v4/classic/errors.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod/v4/classic/errors.js
 var _installedErrorProtos2 = /* @__PURE__ */ new WeakSet([Object.prototype, Error.prototype]);
 function _lazyMethod2(proto, key, make) {
   Object.defineProperty(proto, key, {
@@ -41845,7 +42015,7 @@ var ZodRealError2 = /* @__PURE__ */ $constructor2("ZodError", initializer4, void
   Parent: Error
 });
 
-// node_modules/zod/v4/classic/parse.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod/v4/classic/parse.js
 var parse6 = /* @__PURE__ */ _parse3(ZodRealError2);
 var parseAsync4 = /* @__PURE__ */ _parseAsync3(ZodRealError2);
 var safeParse4 = /* @__PURE__ */ _safeParse2(ZodRealError2);
@@ -41859,7 +42029,7 @@ var safeDecode3 = /* @__PURE__ */ _safeDecode2(ZodRealError2);
 var safeEncodeAsync3 = /* @__PURE__ */ _safeEncodeAsync2(ZodRealError2);
 var safeDecodeAsync3 = /* @__PURE__ */ _safeDecodeAsync2(ZodRealError2);
 
-// node_modules/zod/v4/classic/schemas.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod/v4/classic/schemas.js
 function _ensureDefaultLocale2() {
   if (!globalConfig2.localeError)
     config3(en_default2());
@@ -42533,7 +42703,7 @@ var ZodRecord2 = /* @__PURE__ */ $constructor2("ZodRecord", (inst, def) => {
   inst.keyType = def.keyType;
   inst.valueType = def.valueType;
 });
-function record2(keyType, valueType, params) {
+function record3(keyType, valueType, params) {
   if (!valueType || !valueType._zod) {
     return new ZodRecord2({
       type: "record",
@@ -42803,7 +42973,7 @@ function preprocess2(fn, schema) {
   });
 }
 
-// node_modules/zod/v4/classic/iso.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod/v4/classic/iso.js
 var iso_exports2 = {};
 __export(iso_exports2, {
   ZodISODate: () => ZodISODate2,
@@ -42828,7 +42998,7 @@ function duration4(params) {
   return _isoDuration2(ZodISODuration2, params);
 }
 
-// node_modules/@modelcontextprotocol/sdk/dist/esm/types.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/@modelcontextprotocol/sdk/dist/esm/types.js
 var LATEST_PROTOCOL_VERSION = "2025-11-25";
 var SUPPORTED_PROTOCOL_VERSIONS = [LATEST_PROTOCOL_VERSION, "2025-06-18", "2025-03-26", "2024-11-05", "2024-10-07"];
 var RELATED_TASK_META_KEY = "io.modelcontextprotocol/related-task";
@@ -43045,7 +43215,7 @@ var ImplementationSchema = BaseMetadataSchema.extend({
 });
 var FormElicitationCapabilitySchema = intersection2(object2({
   applyDefaults: boolean5().optional()
-}), record2(string5(), unknown2()));
+}), record3(string5(), unknown2()));
 var ElicitationCapabilitySchema = preprocess2((value) => {
   if (value && typeof value === "object" && !Array.isArray(value)) {
     if (Object.keys(value).length === 0) {
@@ -43056,7 +43226,7 @@ var ElicitationCapabilitySchema = preprocess2((value) => {
 }, intersection2(object2({
   form: FormElicitationCapabilitySchema.optional(),
   url: AssertObjectSchema.optional()
-}), record2(string5(), unknown2()).optional()));
+}), record3(string5(), unknown2()).optional()));
 var ClientTasksCapabilitySchema = looseObject2({
   /**
    * Present if the client supports listing tasks.
@@ -43109,7 +43279,7 @@ var ClientCapabilitiesSchema = object2({
   /**
    * Experimental, non-standard capabilities that the client supports.
    */
-  experimental: record2(string5(), AssertObjectSchema).optional(),
+  experimental: record3(string5(), AssertObjectSchema).optional(),
   /**
    * Present if the client supports sampling from an LLM.
    */
@@ -43144,7 +43314,7 @@ var ClientCapabilitiesSchema = object2({
   /**
    * Extensions that the client supports. Keys are extension identifiers (vendor-prefix/extension-name).
    */
-  extensions: record2(string5(), AssertObjectSchema).optional()
+  extensions: record3(string5(), AssertObjectSchema).optional()
 });
 var InitializeRequestParamsSchema = BaseRequestParamsSchema.extend({
   /**
@@ -43162,7 +43332,7 @@ var ServerCapabilitiesSchema = object2({
   /**
    * Experimental, non-standard capabilities that the server supports.
    */
-  experimental: record2(string5(), AssertObjectSchema).optional(),
+  experimental: record3(string5(), AssertObjectSchema).optional(),
   /**
    * Present if the server supports sending log messages to the client.
    */
@@ -43209,7 +43379,7 @@ var ServerCapabilitiesSchema = object2({
   /**
    * Extensions that the server supports. Keys are extension identifiers (vendor-prefix/extension-name).
    */
-  extensions: record2(string5(), AssertObjectSchema).optional()
+  extensions: record3(string5(), AssertObjectSchema).optional()
 });
 var InitializeResultSchema = ResultSchema.extend({
   /**
@@ -43347,7 +43517,7 @@ var ResourceContentsSchema = object2({
    * See [MCP specification](https://github.com/modelcontextprotocol/modelcontextprotocol/blob/47339c03c143bb4ec01a26e721a1b8fe66634ebe/docs/specification/draft/basic/index.mdx#general-fields)
    * for notes on _meta usage.
    */
-  _meta: record2(string5(), unknown2()).optional()
+  _meta: record3(string5(), unknown2()).optional()
 });
 var TextResourceContentsSchema = ResourceContentsSchema.extend({
   /**
@@ -43541,7 +43711,7 @@ var GetPromptRequestParamsSchema = BaseRequestParamsSchema.extend({
   /**
    * Arguments to use for templating the prompt.
    */
-  arguments: record2(string5(), string5()).optional()
+  arguments: record3(string5(), string5()).optional()
 });
 var GetPromptRequestSchema = RequestSchema.extend({
   method: literal2("prompts/get"),
@@ -43561,7 +43731,7 @@ var TextContentSchema = object2({
    * See [MCP specification](https://github.com/modelcontextprotocol/modelcontextprotocol/blob/47339c03c143bb4ec01a26e721a1b8fe66634ebe/docs/specification/draft/basic/index.mdx#general-fields)
    * for notes on _meta usage.
    */
-  _meta: record2(string5(), unknown2()).optional()
+  _meta: record3(string5(), unknown2()).optional()
 });
 var ImageContentSchema = object2({
   type: literal2("image"),
@@ -43581,7 +43751,7 @@ var ImageContentSchema = object2({
    * See [MCP specification](https://github.com/modelcontextprotocol/modelcontextprotocol/blob/47339c03c143bb4ec01a26e721a1b8fe66634ebe/docs/specification/draft/basic/index.mdx#general-fields)
    * for notes on _meta usage.
    */
-  _meta: record2(string5(), unknown2()).optional()
+  _meta: record3(string5(), unknown2()).optional()
 });
 var AudioContentSchema = object2({
   type: literal2("audio"),
@@ -43601,7 +43771,7 @@ var AudioContentSchema = object2({
    * See [MCP specification](https://github.com/modelcontextprotocol/modelcontextprotocol/blob/47339c03c143bb4ec01a26e721a1b8fe66634ebe/docs/specification/draft/basic/index.mdx#general-fields)
    * for notes on _meta usage.
    */
-  _meta: record2(string5(), unknown2()).optional()
+  _meta: record3(string5(), unknown2()).optional()
 });
 var ToolUseContentSchema = object2({
   type: literal2("tool_use"),
@@ -43619,12 +43789,12 @@ var ToolUseContentSchema = object2({
    * Arguments to pass to the tool.
    * Must conform to the tool's inputSchema.
    */
-  input: record2(string5(), unknown2()),
+  input: record3(string5(), unknown2()),
   /**
    * See [MCP specification](https://github.com/modelcontextprotocol/modelcontextprotocol/blob/47339c03c143bb4ec01a26e721a1b8fe66634ebe/docs/specification/draft/basic/index.mdx#general-fields)
    * for notes on _meta usage.
    */
-  _meta: record2(string5(), unknown2()).optional()
+  _meta: record3(string5(), unknown2()).optional()
 });
 var EmbeddedResourceSchema = object2({
   type: literal2("resource"),
@@ -43637,7 +43807,7 @@ var EmbeddedResourceSchema = object2({
    * See [MCP specification](https://github.com/modelcontextprotocol/modelcontextprotocol/blob/47339c03c143bb4ec01a26e721a1b8fe66634ebe/docs/specification/draft/basic/index.mdx#general-fields)
    * for notes on _meta usage.
    */
-  _meta: record2(string5(), unknown2()).optional()
+  _meta: record3(string5(), unknown2()).optional()
 });
 var ResourceLinkSchema = ResourceSchema.extend({
   type: literal2("resource_link")
@@ -43727,7 +43897,7 @@ var ToolSchema = object2({
    */
   inputSchema: object2({
     type: literal2("object"),
-    properties: record2(string5(), AssertObjectSchema).optional(),
+    properties: record3(string5(), AssertObjectSchema).optional(),
     required: array2(string5()).optional()
   }).catchall(unknown2()),
   /**
@@ -43737,7 +43907,7 @@ var ToolSchema = object2({
    */
   outputSchema: object2({
     type: literal2("object"),
-    properties: record2(string5(), AssertObjectSchema).optional(),
+    properties: record3(string5(), AssertObjectSchema).optional(),
     required: array2(string5()).optional()
   }).catchall(unknown2()).optional(),
   /**
@@ -43752,7 +43922,7 @@ var ToolSchema = object2({
    * See [MCP specification](https://github.com/modelcontextprotocol/modelcontextprotocol/blob/47339c03c143bb4ec01a26e721a1b8fe66634ebe/docs/specification/draft/basic/index.mdx#general-fields)
    * for notes on _meta usage.
    */
-  _meta: record2(string5(), unknown2()).optional()
+  _meta: record3(string5(), unknown2()).optional()
 });
 var ListToolsRequestSchema = PaginatedRequestSchema.extend({
   method: literal2("tools/list")
@@ -43773,7 +43943,7 @@ var CallToolResultSchema = ResultSchema.extend({
    *
    * If the Tool defines an outputSchema, this field MUST be present in the result, and contain a JSON object that matches the schema.
    */
-  structuredContent: record2(string5(), unknown2()).optional(),
+  structuredContent: record3(string5(), unknown2()).optional(),
   /**
    * Whether the tool call ended in an error.
    *
@@ -43801,7 +43971,7 @@ var CallToolRequestParamsSchema = TaskAugmentedRequestParamsSchema.extend({
   /**
    * Arguments to pass to the tool.
    */
-  arguments: record2(string5(), unknown2()).optional()
+  arguments: record3(string5(), unknown2()).optional()
 });
 var CallToolRequestSchema = RequestSchema.extend({
   method: literal2("tools/call"),
@@ -43903,7 +44073,7 @@ var ToolResultContentSchema = object2({
    * See [MCP specification](https://github.com/modelcontextprotocol/modelcontextprotocol/blob/47339c03c143bb4ec01a26e721a1b8fe66634ebe/docs/specification/draft/basic/index.mdx#general-fields)
    * for notes on _meta usage.
    */
-  _meta: record2(string5(), unknown2()).optional()
+  _meta: record3(string5(), unknown2()).optional()
 });
 var SamplingContentSchema = discriminatedUnion2("type", [TextContentSchema, ImageContentSchema, AudioContentSchema]);
 var SamplingMessageContentBlockSchema = discriminatedUnion2("type", [
@@ -43920,7 +44090,7 @@ var SamplingMessageSchema = object2({
    * See [MCP specification](https://github.com/modelcontextprotocol/modelcontextprotocol/blob/47339c03c143bb4ec01a26e721a1b8fe66634ebe/docs/specification/draft/basic/index.mdx#general-fields)
    * for notes on _meta usage.
    */
-  _meta: record2(string5(), unknown2()).optional()
+  _meta: record3(string5(), unknown2()).optional()
 });
 var CreateMessageRequestParamsSchema = TaskAugmentedRequestParamsSchema.extend({
   messages: array2(SamplingMessageSchema),
@@ -44108,7 +44278,7 @@ var ElicitRequestFormParamsSchema = TaskAugmentedRequestParamsSchema.extend({
    */
   requestedSchema: object2({
     type: literal2("object"),
-    properties: record2(string5(), PrimitiveSchemaDefinitionSchema),
+    properties: record3(string5(), PrimitiveSchemaDefinitionSchema),
     required: array2(string5()).optional()
   })
 });
@@ -44160,7 +44330,7 @@ var ElicitResultSchema = ResultSchema.extend({
    * Per MCP spec, content is "typically omitted" for decline/cancel actions.
    * We normalize null to undefined for leniency while maintaining type compatibility.
    */
-  content: preprocess2((val) => val === null ? void 0 : val, record2(string5(), union2([string5(), number5(), boolean5(), array2(string5())])).optional())
+  content: preprocess2((val) => val === null ? void 0 : val, record3(string5(), union2([string5(), number5(), boolean5(), array2(string5())])).optional())
 });
 var ResourceTemplateReferenceSchema = object2({
   type: literal2("ref/resource"),
@@ -44195,7 +44365,7 @@ var CompleteRequestParamsSchema = BaseRequestParamsSchema.extend({
     /**
      * Previously-resolved variables in a URI template or prompt.
      */
-    arguments: record2(string5(), string5()).optional()
+    arguments: record3(string5(), string5()).optional()
   }).optional()
 });
 var CompleteRequestSchema = RequestSchema.extend({
@@ -44243,7 +44413,7 @@ var RootSchema = object2({
    * See [MCP specification](https://github.com/modelcontextprotocol/modelcontextprotocol/blob/47339c03c143bb4ec01a26e721a1b8fe66634ebe/docs/specification/draft/basic/index.mdx#general-fields)
    * for notes on _meta usage.
    */
-  _meta: record2(string5(), unknown2()).optional()
+  _meta: record3(string5(), unknown2()).optional()
 });
 var ListRootsRequestSchema = RequestSchema.extend({
   method: literal2("roots/list"),
@@ -44359,7 +44529,7 @@ var UrlElicitationRequiredError = class extends McpError {
   }
 };
 
-// node_modules/@modelcontextprotocol/sdk/dist/esm/shared/stdio.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/@modelcontextprotocol/sdk/dist/esm/shared/stdio.js
 var STDIO_DEFAULT_MAX_BUFFER_SIZE = 10 * 1024 * 1024;
 var ReadBuffer = class {
   constructor(options) {
@@ -44396,7 +44566,7 @@ function serializeMessage(message) {
   return JSON.stringify(message) + "\n";
 }
 
-// node_modules/@modelcontextprotocol/sdk/dist/esm/server/stdio.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/@modelcontextprotocol/sdk/dist/esm/server/stdio.js
 var StdioServerTransport = class {
   constructor(_stdin = import_node_process.default.stdin, _stdout = import_node_process.default.stdout, options) {
     this._stdin = _stdin;
@@ -44463,14 +44633,14 @@ var StdioServerTransport = class {
   }
 };
 
-// ../../packages/kit-hosts/dist/types.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-hosts/dist/types.js
 var HOST_IDS = ["cursor", "claude-code", "codex", "chatgpt", "qoder", "antigravity", "workbuddy", "deepseek-harness", "vscode"];
 
-// ../../packages/kit-hosts/dist/hosts/antigravity.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-hosts/dist/hosts/antigravity.js
 var import_node_fs7 = require("node:fs");
 var import_node_path12 = require("node:path");
 
-// ../../packages/kit-hosts/dist/files.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-hosts/dist/files.js
 var import_node_fs4 = require("node:fs");
 var import_node_path9 = require("node:path");
 function copyTree(from, to) {
@@ -44484,11 +44654,11 @@ function replaceFolder(from, to) {
   copyTree(from, to);
 }
 
-// ../../packages/kit-hosts/dist/layout.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-hosts/dist/layout.js
 var import_node_fs6 = require("node:fs");
 var import_node_path11 = require("node:path");
 
-// ../../packages/kit-hosts/dist/json.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-hosts/dist/json.js
 var import_node_fs5 = require("node:fs");
 var import_node_path10 = require("node:path");
 var import_node_util = require("node:util");
@@ -44576,7 +44746,7 @@ function getPath(data, path2) {
 }
 var sameJson = (a, b) => (0, import_node_util.isDeepStrictEqual)(a, b);
 
-// ../../packages/kit-hosts/dist/layout.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-hosts/dist/layout.js
 function listFiles(dir, base = dir) {
   return (0, import_node_fs6.readdirSync)(dir, { withFileTypes: true }).flatMap((entry) => {
     const full = (0, import_node_path11.join)(dir, entry.name);
@@ -44647,7 +44817,7 @@ var PackageCheck = class {
   }
 };
 
-// ../../packages/kit-hosts/dist/hosts/antigravity.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-hosts/dist/hosts/antigravity.js
 var plugin = {
   kind: "plugin",
   file: "plugin.json",
@@ -44736,7 +44906,7 @@ var antigravity = {
   }
 };
 
-// ../../packages/kit-hosts/dist/hosts/chatgpt.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-hosts/dist/hosts/chatgpt.js
 var SCHEMA = "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json";
 var FORBIDDEN = ["mcp.json", ".mcp.json", "hooks", "bin", ".codex-plugin"];
 var plugin2 = {
@@ -44805,7 +44975,7 @@ var chatgpt = {
   }
 };
 
-// ../../packages/kit-hosts/dist/hosts/claude-code.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-hosts/dist/hosts/claude-code.js
 var import_node_path13 = require("node:path");
 var plugin3 = {
   kind: "plugin",
@@ -44854,7 +45024,7 @@ var claudeCode = {
   }
 };
 
-// ../../packages/kit-hosts/dist/hosts/codex.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-hosts/dist/hosts/codex.js
 var import_node_fs8 = require("node:fs");
 var import_node_path14 = require("node:path");
 var marketplace2 = {
@@ -44978,7 +45148,7 @@ var codex = {
   }
 };
 
-// ../../packages/kit-hosts/dist/hosts/cursor.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-hosts/dist/hosts/cursor.js
 var import_node_fs9 = require("node:fs");
 var import_node_path15 = require("node:path");
 var plugin5 = {
@@ -45040,7 +45210,7 @@ var cursor = {
   }
 };
 
-// ../../packages/kit-hosts/dist/hosts/deepseek-harness.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-hosts/dist/hosts/deepseek-harness.js
 var import_node_fs10 = require("node:fs");
 var import_node_path16 = require("node:path");
 var packageJson = {
@@ -45156,7 +45326,7 @@ var deepseekHarness = {
   }
 };
 
-// ../../packages/kit-hosts/dist/hosts/qoder.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-hosts/dist/hosts/qoder.js
 var plugin6 = {
   kind: "plugin",
   file: ".qoder-plugin/plugin.json",
@@ -45182,7 +45352,7 @@ var qoder = {
   }
 };
 
-// ../../packages/kit-hosts/dist/hosts/vscode.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-hosts/dist/hosts/vscode.js
 var import_node_fs11 = require("node:fs");
 var import_node_path17 = require("node:path");
 var import_node_url = require("node:url");
@@ -45307,7 +45477,7 @@ function editorCli(machine, editor) {
   return [cli];
 }
 
-// ../../packages/kit-hosts/dist/hosts/workbuddy.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-hosts/dist/hosts/workbuddy.js
 var pageManifest = {
   kind: "manifest",
   file: "manifest.json",
@@ -45348,7 +45518,7 @@ var workbuddy = {
   }
 };
 
-// ../../packages/kit-hosts/dist/hosts/index.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-hosts/dist/hosts/index.js
 var HOSTS = {
   cursor,
   "claude-code": claudeCode,
@@ -45367,11 +45537,11 @@ function getHost(id) {
   return HOSTS[id];
 }
 
-// ../../packages/kit-hosts/dist/install.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-hosts/dist/install.js
 var import_node_fs12 = require("node:fs");
 var import_node_os8 = require("node:os");
 
-// ../../packages/kit-hosts/dist/toml.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-hosts/dist/toml.js
 var bareKey = /^[A-Za-z0-9_-]+$/;
 var tomlKey = (name) => bareKey.test(name) ? name : JSON.stringify(name);
 var escapeRegExp = (text3) => text3.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -45485,7 +45655,7 @@ ${after}` : `${before}
 `;
 }
 
-// ../../packages/kit-hosts/dist/install.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/packages/kit-hosts/dist/install.js
 function thisMachine() {
   return { home: (0, import_node_os8.homedir)(), platform: process.platform, env: process.env };
 }
@@ -45700,7 +45870,7 @@ function uninstall(options) {
   return steps2;
 }
 
-// node_modules/zod/v3/helpers/util.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod/v3/helpers/util.js
 var util;
 (function(util2) {
   util2.assertEqual = (_) => {
@@ -45834,7 +46004,7 @@ var getParsedType3 = (data) => {
   }
 };
 
-// node_modules/zod/v3/ZodError.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod/v3/ZodError.js
 var ZodIssueCode2 = util.arrayToEnum([
   "invalid_type",
   "invalid_literal",
@@ -45963,7 +46133,7 @@ ZodError2.create = (issues) => {
   return error63;
 };
 
-// node_modules/zod/v3/locales/en.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod/v3/locales/en.js
 var errorMap = (issue3, _ctx) => {
   let message;
   switch (issue3.code) {
@@ -46066,13 +46236,13 @@ var errorMap = (issue3, _ctx) => {
 };
 var en_default3 = errorMap;
 
-// node_modules/zod/v3/errors.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod/v3/errors.js
 var overrideErrorMap = en_default3;
 function getErrorMap2() {
   return overrideErrorMap;
 }
 
-// node_modules/zod/v3/helpers/parseUtil.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod/v3/helpers/parseUtil.js
 var makeIssue = (params) => {
   const { data, path: path2, errorMaps, issueData } = params;
   const fullPath = [...path2, ...issueData.path || []];
@@ -46181,14 +46351,14 @@ var isDirty = (x2) => x2.status === "dirty";
 var isValid = (x2) => x2.status === "valid";
 var isAsync = (x2) => typeof Promise !== "undefined" && x2 instanceof Promise;
 
-// node_modules/zod/v3/helpers/errorUtil.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod/v3/helpers/errorUtil.js
 var errorUtil;
 (function(errorUtil2) {
   errorUtil2.errToObj = (message) => typeof message === "string" ? { message } : message || {};
   errorUtil2.toString = (message) => typeof message === "string" ? message : message?.message;
 })(errorUtil || (errorUtil = {}));
 
-// node_modules/zod/v3/types.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod/v3/types.js
 var ParseInputLazyPath = class {
   constructor(parent, value, path2, key) {
     this._cachedPath = [];
@@ -49595,7 +49765,7 @@ var nullableType = ZodNullable3.create;
 var preprocessType = ZodEffects.createWithPreprocess;
 var pipelineType = ZodPipeline.create;
 
-// node_modules/zod/v4/mini/schemas.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod/v4/mini/schemas.js
 var ZodMiniType = /* @__PURE__ */ $constructor2("ZodMiniType", (inst, def) => {
   if (!inst._zod)
     throw new Error("Uninitialized schema in ZodMiniType.");
@@ -49661,7 +49831,7 @@ function object3(shape, params) {
   return new ZodMiniObject(def);
 }
 
-// node_modules/@modelcontextprotocol/sdk/dist/esm/server/zod-compat.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/@modelcontextprotocol/sdk/dist/esm/server/zod-compat.js
 function isZ4Schema(s) {
   const schema = s;
   return !!schema._zod;
@@ -49821,12 +49991,12 @@ function getLiteralValue(schema) {
   return void 0;
 }
 
-// node_modules/@modelcontextprotocol/sdk/dist/esm/experimental/tasks/interfaces.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/@modelcontextprotocol/sdk/dist/esm/experimental/tasks/interfaces.js
 function isTerminal(status3) {
   return status3 === "completed" || status3 === "failed" || status3 === "cancelled";
 }
 
-// node_modules/zod-to-json-schema/dist/esm/Options.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod-to-json-schema/dist/esm/Options.js
 var ignoreOverride = /* @__PURE__ */ Symbol("Let zodToJsonSchema decide on which parser to use");
 var defaultOptions = {
   name: void 0,
@@ -49860,7 +50030,7 @@ var getDefaultOptions = (options) => typeof options === "string" ? {
   ...options
 };
 
-// node_modules/zod-to-json-schema/dist/esm/Refs.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod-to-json-schema/dist/esm/Refs.js
 var getRefs = (options) => {
   const _options = getDefaultOptions(options);
   const currentPath = _options.name !== void 0 ? [..._options.basePath, _options.definitionPath, _options.name] : _options.basePath;
@@ -49881,7 +50051,7 @@ var getRefs = (options) => {
   };
 };
 
-// node_modules/zod-to-json-schema/dist/esm/errorMessages.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod-to-json-schema/dist/esm/errorMessages.js
 function addErrorMessage(res, key, errorMessage, refs) {
   if (!refs?.errorMessages)
     return;
@@ -49897,7 +50067,7 @@ function setResponseValueAndErrors(res, key, value, errorMessage, refs) {
   addErrorMessage(res, key, errorMessage, refs);
 }
 
-// node_modules/zod-to-json-schema/dist/esm/getRelativePath.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod-to-json-schema/dist/esm/getRelativePath.js
 var getRelativePath = (pathA, pathB) => {
   let i2 = 0;
   for (; i2 < pathA.length && i2 < pathB.length; i2++) {
@@ -49907,7 +50077,7 @@ var getRelativePath = (pathA, pathB) => {
   return [(pathA.length - i2).toString(), ...pathB.slice(i2)].join("/");
 };
 
-// node_modules/zod-to-json-schema/dist/esm/parsers/any.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod-to-json-schema/dist/esm/parsers/any.js
 function parseAnyDef(refs) {
   if (refs.target !== "openAi") {
     return {};
@@ -49923,7 +50093,7 @@ function parseAnyDef(refs) {
   };
 }
 
-// node_modules/zod-to-json-schema/dist/esm/parsers/array.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod-to-json-schema/dist/esm/parsers/array.js
 function parseArrayDef(def, refs) {
   const res = {
     type: "array"
@@ -49947,7 +50117,7 @@ function parseArrayDef(def, refs) {
   return res;
 }
 
-// node_modules/zod-to-json-schema/dist/esm/parsers/bigint.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod-to-json-schema/dist/esm/parsers/bigint.js
 function parseBigintDef(def, refs) {
   const res = {
     type: "integer",
@@ -49993,24 +50163,24 @@ function parseBigintDef(def, refs) {
   return res;
 }
 
-// node_modules/zod-to-json-schema/dist/esm/parsers/boolean.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod-to-json-schema/dist/esm/parsers/boolean.js
 function parseBooleanDef() {
   return {
     type: "boolean"
   };
 }
 
-// node_modules/zod-to-json-schema/dist/esm/parsers/branded.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod-to-json-schema/dist/esm/parsers/branded.js
 function parseBrandedDef(_def, refs) {
   return parseDef(_def.type._def, refs);
 }
 
-// node_modules/zod-to-json-schema/dist/esm/parsers/catch.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod-to-json-schema/dist/esm/parsers/catch.js
 var parseCatchDef = (def, refs) => {
   return parseDef(def.innerType._def, refs);
 };
 
-// node_modules/zod-to-json-schema/dist/esm/parsers/date.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod-to-json-schema/dist/esm/parsers/date.js
 function parseDateDef(def, refs, overrideDateStrategy) {
   const strategy = overrideDateStrategy ?? refs.dateStrategy;
   if (Array.isArray(strategy)) {
@@ -50069,7 +50239,7 @@ var integerDateParser = (def, refs) => {
   return res;
 };
 
-// node_modules/zod-to-json-schema/dist/esm/parsers/default.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod-to-json-schema/dist/esm/parsers/default.js
 function parseDefaultDef(_def, refs) {
   return {
     ...parseDef(_def.innerType._def, refs),
@@ -50077,12 +50247,12 @@ function parseDefaultDef(_def, refs) {
   };
 }
 
-// node_modules/zod-to-json-schema/dist/esm/parsers/effects.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod-to-json-schema/dist/esm/parsers/effects.js
 function parseEffectsDef(_def, refs) {
   return refs.effectStrategy === "input" ? parseDef(_def.schema._def, refs) : parseAnyDef(refs);
 }
 
-// node_modules/zod-to-json-schema/dist/esm/parsers/enum.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod-to-json-schema/dist/esm/parsers/enum.js
 function parseEnumDef(def) {
   return {
     type: "string",
@@ -50090,7 +50260,7 @@ function parseEnumDef(def) {
   };
 }
 
-// node_modules/zod-to-json-schema/dist/esm/parsers/intersection.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod-to-json-schema/dist/esm/parsers/intersection.js
 var isJsonSchema7AllOfType = (type) => {
   if ("type" in type && type.type === "string")
     return false;
@@ -50132,7 +50302,7 @@ function parseIntersectionDef(def, refs) {
   } : void 0;
 }
 
-// node_modules/zod-to-json-schema/dist/esm/parsers/literal.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod-to-json-schema/dist/esm/parsers/literal.js
 function parseLiteralDef(def, refs) {
   const parsedType3 = typeof def.value;
   if (parsedType3 !== "bigint" && parsedType3 !== "number" && parsedType3 !== "boolean" && parsedType3 !== "string") {
@@ -50152,7 +50322,7 @@ function parseLiteralDef(def, refs) {
   };
 }
 
-// node_modules/zod-to-json-schema/dist/esm/parsers/string.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod-to-json-schema/dist/esm/parsers/string.js
 var emojiRegex2 = void 0;
 var zodPatterns = {
   /**
@@ -50477,7 +50647,7 @@ function stringifyRegExpWithFlags(regex, refs) {
   return pattern;
 }
 
-// node_modules/zod-to-json-schema/dist/esm/parsers/record.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod-to-json-schema/dist/esm/parsers/record.js
 function parseRecordDef(def, refs) {
   if (refs.target === "openAi") {
     console.warn("Warning: OpenAI may not support records in schemas! Try an array of key-value pairs instead.");
@@ -50529,7 +50699,7 @@ function parseRecordDef(def, refs) {
   return schema;
 }
 
-// node_modules/zod-to-json-schema/dist/esm/parsers/map.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod-to-json-schema/dist/esm/parsers/map.js
 function parseMapDef(def, refs) {
   if (refs.mapStrategy === "record") {
     return parseRecordDef(def, refs);
@@ -50554,7 +50724,7 @@ function parseMapDef(def, refs) {
   };
 }
 
-// node_modules/zod-to-json-schema/dist/esm/parsers/nativeEnum.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod-to-json-schema/dist/esm/parsers/nativeEnum.js
 function parseNativeEnumDef(def) {
   const object4 = def.values;
   const actualKeys = Object.keys(def.values).filter((key) => {
@@ -50568,7 +50738,7 @@ function parseNativeEnumDef(def) {
   };
 }
 
-// node_modules/zod-to-json-schema/dist/esm/parsers/never.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod-to-json-schema/dist/esm/parsers/never.js
 function parseNeverDef(refs) {
   return refs.target === "openAi" ? void 0 : {
     not: parseAnyDef({
@@ -50578,7 +50748,7 @@ function parseNeverDef(refs) {
   };
 }
 
-// node_modules/zod-to-json-schema/dist/esm/parsers/null.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod-to-json-schema/dist/esm/parsers/null.js
 function parseNullDef(refs) {
   return refs.target === "openApi3" ? {
     enum: ["null"],
@@ -50588,7 +50758,7 @@ function parseNullDef(refs) {
   };
 }
 
-// node_modules/zod-to-json-schema/dist/esm/parsers/union.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod-to-json-schema/dist/esm/parsers/union.js
 var primitiveMappings = {
   ZodString: "string",
   ZodNumber: "number",
@@ -50656,7 +50826,7 @@ var asAnyOf = (def, refs) => {
   return anyOf.length ? { anyOf } : void 0;
 };
 
-// node_modules/zod-to-json-schema/dist/esm/parsers/nullable.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod-to-json-schema/dist/esm/parsers/nullable.js
 function parseNullableDef(def, refs) {
   if (["ZodString", "ZodNumber", "ZodBigInt", "ZodBoolean", "ZodNull"].includes(def.innerType._def.typeName) && (!def.innerType._def.checks || !def.innerType._def.checks.length)) {
     if (refs.target === "openApi3") {
@@ -50688,7 +50858,7 @@ function parseNullableDef(def, refs) {
   return base && { anyOf: [base, { type: "null" }] };
 }
 
-// node_modules/zod-to-json-schema/dist/esm/parsers/number.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod-to-json-schema/dist/esm/parsers/number.js
 function parseNumberDef(def, refs) {
   const res = {
     type: "number"
@@ -50737,7 +50907,7 @@ function parseNumberDef(def, refs) {
   return res;
 }
 
-// node_modules/zod-to-json-schema/dist/esm/parsers/object.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod-to-json-schema/dist/esm/parsers/object.js
 function parseObjectDef(def, refs) {
   const forceOptionalIntoNullable = refs.target === "openAi";
   const result = {
@@ -50807,7 +50977,7 @@ function safeIsOptional(schema) {
   }
 }
 
-// node_modules/zod-to-json-schema/dist/esm/parsers/optional.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod-to-json-schema/dist/esm/parsers/optional.js
 var parseOptionalDef = (def, refs) => {
   if (refs.currentPath.toString() === refs.propertyPath?.toString()) {
     return parseDef(def.innerType._def, refs);
@@ -50826,7 +50996,7 @@ var parseOptionalDef = (def, refs) => {
   } : parseAnyDef(refs);
 };
 
-// node_modules/zod-to-json-schema/dist/esm/parsers/pipeline.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod-to-json-schema/dist/esm/parsers/pipeline.js
 var parsePipelineDef = (def, refs) => {
   if (refs.pipeStrategy === "input") {
     return parseDef(def.in._def, refs);
@@ -50846,12 +51016,12 @@ var parsePipelineDef = (def, refs) => {
   };
 };
 
-// node_modules/zod-to-json-schema/dist/esm/parsers/promise.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod-to-json-schema/dist/esm/parsers/promise.js
 function parsePromiseDef(def, refs) {
   return parseDef(def.type._def, refs);
 }
 
-// node_modules/zod-to-json-schema/dist/esm/parsers/set.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod-to-json-schema/dist/esm/parsers/set.js
 function parseSetDef(def, refs) {
   const items = parseDef(def.valueType._def, {
     ...refs,
@@ -50871,7 +51041,7 @@ function parseSetDef(def, refs) {
   return schema;
 }
 
-// node_modules/zod-to-json-schema/dist/esm/parsers/tuple.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod-to-json-schema/dist/esm/parsers/tuple.js
 function parseTupleDef(def, refs) {
   if (def.rest) {
     return {
@@ -50899,24 +51069,24 @@ function parseTupleDef(def, refs) {
   }
 }
 
-// node_modules/zod-to-json-schema/dist/esm/parsers/undefined.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod-to-json-schema/dist/esm/parsers/undefined.js
 function parseUndefinedDef(refs) {
   return {
     not: parseAnyDef(refs)
   };
 }
 
-// node_modules/zod-to-json-schema/dist/esm/parsers/unknown.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod-to-json-schema/dist/esm/parsers/unknown.js
 function parseUnknownDef(refs) {
   return parseAnyDef(refs);
 }
 
-// node_modules/zod-to-json-schema/dist/esm/parsers/readonly.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod-to-json-schema/dist/esm/parsers/readonly.js
 var parseReadonlyDef = (def, refs) => {
   return parseDef(def.innerType._def, refs);
 };
 
-// node_modules/zod-to-json-schema/dist/esm/selectParser.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod-to-json-schema/dist/esm/selectParser.js
 var selectParser = (def, typeName, refs) => {
   switch (typeName) {
     case ZodFirstPartyTypeKind2.ZodString:
@@ -50992,7 +51162,7 @@ var selectParser = (def, typeName, refs) => {
   }
 };
 
-// node_modules/zod-to-json-schema/dist/esm/parseDef.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod-to-json-schema/dist/esm/parseDef.js
 function parseDef(def, refs, forceResolution = false) {
   const seenItem = refs.seen.get(def);
   if (refs.override) {
@@ -51048,7 +51218,7 @@ var addMeta = (def, refs, jsonSchema) => {
   return jsonSchema;
 };
 
-// node_modules/zod-to-json-schema/dist/esm/zodToJsonSchema.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/zod-to-json-schema/dist/esm/zodToJsonSchema.js
 var zodToJsonSchema = (schema, options) => {
   const refs = getRefs(options);
   let definitions = typeof options === "object" && options.definitions ? Object.entries(options.definitions).reduce((acc, [name2, schema2]) => ({
@@ -51110,7 +51280,7 @@ var zodToJsonSchema = (schema, options) => {
   return combined;
 };
 
-// node_modules/@modelcontextprotocol/sdk/dist/esm/server/zod-json-schema-compat.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/@modelcontextprotocol/sdk/dist/esm/server/zod-json-schema-compat.js
 function mapMiniTarget(t) {
   if (!t)
     return "draft-7";
@@ -51152,7 +51322,7 @@ function parseWithCompat(schema, data) {
   return result.data;
 }
 
-// node_modules/@modelcontextprotocol/sdk/dist/esm/shared/protocol.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/@modelcontextprotocol/sdk/dist/esm/shared/protocol.js
 var DEFAULT_REQUEST_TIMEOUT_MSEC = 6e4;
 var Protocol = class {
   constructor(_options) {
@@ -52129,7 +52299,7 @@ function mergeCapabilities(base, additional) {
   return result;
 }
 
-// node_modules/@modelcontextprotocol/sdk/dist/esm/validation/ajv-provider.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/@modelcontextprotocol/sdk/dist/esm/validation/ajv-provider.js
 var import_ajv = __toESM(require_ajv(), 1);
 var import_ajv_formats = __toESM(require_dist(), 1);
 function createDefaultAjvInstance() {
@@ -52197,7 +52367,7 @@ var AjvJsonSchemaValidator = class {
   }
 };
 
-// node_modules/@modelcontextprotocol/sdk/dist/esm/experimental/tasks/server.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/@modelcontextprotocol/sdk/dist/esm/experimental/tasks/server.js
 var ExperimentalServerTasks = class {
   constructor(_server) {
     this._server = _server;
@@ -52410,7 +52580,7 @@ var ExperimentalServerTasks = class {
   }
 };
 
-// node_modules/@modelcontextprotocol/sdk/dist/esm/experimental/tasks/helpers.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/@modelcontextprotocol/sdk/dist/esm/experimental/tasks/helpers.js
 function assertToolsCallTaskCapability(requests, method, entityName) {
   if (!requests) {
     throw new Error(`${entityName} does not support task creation (required for ${method})`);
@@ -52445,7 +52615,7 @@ function assertClientRequestTaskCapability(requests, method, entityName) {
   }
 }
 
-// node_modules/@modelcontextprotocol/sdk/dist/esm/server/index.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/@modelcontextprotocol/sdk/dist/esm/server/index.js
 var Server = class extends Protocol {
   /**
    * Initializes this server with the given name and version information.
@@ -52816,7 +52986,7 @@ var Server = class extends Protocol {
   }
 };
 
-// node_modules/@modelcontextprotocol/sdk/dist/esm/server/completable.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/@modelcontextprotocol/sdk/dist/esm/server/completable.js
 var COMPLETABLE_SYMBOL = /* @__PURE__ */ Symbol.for("mcp.completable");
 function isCompletable(schema) {
   return !!schema && typeof schema === "object" && COMPLETABLE_SYMBOL in schema;
@@ -52830,7 +53000,7 @@ var McpZodTypeKind;
   McpZodTypeKind2["Completable"] = "McpCompletable";
 })(McpZodTypeKind || (McpZodTypeKind = {}));
 
-// node_modules/@modelcontextprotocol/sdk/dist/esm/shared/toolNameValidation.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/@modelcontextprotocol/sdk/dist/esm/shared/toolNameValidation.js
 var TOOL_NAME_REGEX = /^[A-Za-z0-9._-]{1,128}$/;
 function validateToolName(name) {
   const warnings = [];
@@ -52888,7 +53058,7 @@ function validateAndWarnToolName(name) {
   return result.isValid;
 }
 
-// node_modules/@modelcontextprotocol/sdk/dist/esm/experimental/tasks/mcp-server.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/@modelcontextprotocol/sdk/dist/esm/experimental/tasks/mcp-server.js
 var ExperimentalMcpServerTasks = class {
   constructor(_mcpServer) {
     this._mcpServer = _mcpServer;
@@ -52903,7 +53073,7 @@ var ExperimentalMcpServerTasks = class {
   }
 };
 
-// node_modules/@modelcontextprotocol/sdk/dist/esm/server/mcp.js
+// ../../../../../../Users/lhy/Workspace/yunfan-reco-1230/products/runwatch/node_modules/@modelcontextprotocol/sdk/dist/esm/server/mcp.js
 function toolInputElementCount(value, max2) {
   let count = 0;
   const stack = [value];
