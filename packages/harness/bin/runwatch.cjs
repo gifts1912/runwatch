@@ -35701,6 +35701,7 @@ var evidence = external_exports.strictObject({
   sessionId: opt,
   turnId: opt,
   terminal: external_exports.enum(["success", "error", "cancelled"]).optional(),
+  errorCode: external_exports.string().regex(/^[A-Z][A-Z0-9_-]{0,31}$/).optional(),
   actualModel: opt,
   writeDigest: opt,
   inspectedDigest: opt,
@@ -35731,7 +35732,8 @@ function evaluate(r, e, now, data, digest) {
   const execution = e.attribution === "SHARED_TURN" ? "UNKNOWN" : turnExecution;
   const model = !r.model ? "OPTIONAL" : !linked || !e.actualModel ? "UNKNOWN" : e.actualModel === r.model ? "MATCH" : "MISMATCH";
   let artifact = "NOT_FOUND", rows = 0, line;
-  if (data) {
+  if (data?.byteLength === 0) artifact = "EMPTY";
+  else if (data) {
     const g = grid(data, r.sheet);
     const keys = [r.keyColumn, r.dateColumn, ...r.required];
     const valid = g.rows.filter((x2) => x2.values[r.keyColumn]?.trim());
@@ -35750,6 +35752,8 @@ function evaluate(r, e, now, data, digest) {
     businessDate: day,
     delivery,
     execution,
+    errorCode: execution === "ERROR" ? e.errorCode : void 0,
+    fileBytes: data?.byteLength,
     turnExecution,
     attribution: e.attribution,
     model,
@@ -36067,7 +36071,7 @@ var import_node_path8 = require("node:path");
 // package.json
 var package_default = {
   name: "runwatch",
-  version: "0.1.3",
+  version: "0.1.4",
   private: true,
   type: "module",
   description: "\u5B9A\u65F6\u4EFB\u52A1\u5DE1\u68C0\uFF1A\u6838\u5BF9\u8BA1\u5212\u56DE\u6267\u548C\u62A5\u8868\u4E1A\u52A1\u65E5\uFF0C\u533A\u5206\u6295\u9012\u3001\u6267\u884C\u3001\u6A21\u578B\u548C\u6587\u4EF6\u8BC1\u636E\u3002\u79BB\u7EBF\u6838\u5BF9\uFF0C\u4E0D\u81EA\u52A8\u91CD\u8DD1\uFF0C\u672C\u673A\u5904\u7406\u3002",
