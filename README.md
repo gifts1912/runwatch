@@ -16,10 +16,6 @@ Check the CSV, time zone, working days and date column against the receipt. Use 
 
 ## Install
 
-```bash
-dsh plugin --profile web add dsh-runwatch
-```
-
 Use DeepSeek Harness 0.4.0-rc.1 or 0.4.0-rc.2. Choose the profile you run, close it before installation, then restart it. Each profile has its own plugin list.
 
 ```bash
